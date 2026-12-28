@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/readme/banner.png" alt="SideQuest: What shall we do? A folded map with a dotted trail to the SideQuest pin" width="760">
+  <img src="docs/assets/header-map.svg" alt="SideQuest: What shall we do? A folded map with a dotted trail to the SideQuest pin" width="760">
 </p>
 
 <p align="center">

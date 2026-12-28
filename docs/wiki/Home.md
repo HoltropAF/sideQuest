@@ -1,6 +1,6 @@
 # SideQuest
 
-<p align="center"><img src="../readme/banner.png" width="100%" alt="SideQuest: What shall we do? A folded map with a trail to a flag"></p>
+<p align="center"><img src="../assets/header-map.svg" width="100%" alt="SideQuest: What shall we do? A folded map with a trail to a flag"></p>
 
 You know the evening. Nobody has plans, somebody asks "what shall we do?", and that one nice place you once heard about won't come to mind.
 
