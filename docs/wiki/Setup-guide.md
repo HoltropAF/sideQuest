@@ -1,22 +1,14 @@
 # Setup guide
 
-There are three ways to use SideQuest. They differ in who looks after what, so pick the one that fits.
+<p align="center"><img src="images/header-setup.png" width="100%" alt="Setup guide: a SideQuest of your own"></p>
 
-| | What you do | Where your data is |
-| --- | --- | --- |
-| **1. On one device** | Nothing: open [SideQuest](https://side-quest-six-ebon.vercel.app) and tap **Use it on this device** | In that browser only. No account, no sync |
-| **2. Your own copy** | Follow this guide once (about 20 minutes, no coding) | On your devices and in your own free database |
-| **3. Your own version** | The same, and you change the code as you like | The same as 2 |
+You can use SideQuest without setting anything up. Open [the app](https://side-quest-six-ebon.vercel.app), tap **Use it on this device**, and you're done. Your list then lives on that one device.
 
-**Level 1** is for trying it out, or for one phone. You don't need this page at all; do download a backup now and then.
+Would you like the same list on your phone and your computer? Then you make your own copy, with its own web address and its own database. It takes about twenty minutes, it's free, and you only click, copy and paste. Nobody else is in between: other copies can't reach your data, and you can't reach theirs.
 
-**Level 2** is what this guide sets up: your own web address and your own database, with sync between your devices. It costs nothing, and nobody else is in between. Your copy has no link to the author's: other copies cannot reach your data, and you cannot reach theirs.
+It's easiest on a computer. The app also has a [set-up page](https://side-quest-six-ebon.vercel.app/setup.html) that covers the same steps, with buttons to copy what you need.
 
-**Level 3** is level 2 plus changes. The [Developer guide](Developer-guide.md) shows how.
-
-Moving between them is easy: **Download backup** in one place, **Restore a backup** in the other.
-
-Would you rather be led through it with buttons to copy what you need? The app has a [set-up page](https://side-quest-six-ebon.vercel.app/setup.html) covering the same ground. A computer is easier than a phone.
+> Already have ideas in the app? Take them along. **Download backup** in the old place, **Restore a backup** in the new one.
 
 ## 1. Copy the code
 
@@ -70,3 +62,7 @@ Keep in mind that the apps then share accounts, limits, outages and database bac
 `pnpm build` makes a `dist` folder that any static host with HTTPS can serve, at the root of a domain. Set the two variables before you build. Without them the app has no sync and works on one device.
 
 `vercel.json` sets the security headers, which another host needs in its own way. They allow your own site, HTTPS pictures, Supabase, the weather service and OpenStreetMap, and let the app ask where you are for the weather.
+
+---
+
+**Next:** [Use it on more than one device](Using-the-app.md#use-it-on-more-than-one-device). Did something go wrong? See [Troubleshooting](Troubleshooting.md). Want to change how it works? Read the [Developer guide](Developer-guide.md).
