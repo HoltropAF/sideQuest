@@ -112,7 +112,6 @@ React 19, TypeScript and Vite, with Leaflet for the map and `@supabase/supabase-
 | `public/sidequest-logo.svg`, `icon-192-v3.png`, `icon-512-v3.png` | The logo in its original green, and the app icons made from it. The `-v2` icons are kept for installed copies and the upgrade check |
 | `public/setup.html`, `setup.sql`, `setup.js`, `setup.css` | The page about making your own copy, and the whole database as one script. `setup.test.ts` keeps them in step with the app |
 | `scripts/sidequest-visits.sql` | The visits table, for a database from before 0.12.0 |
-| `scripts/normalize-activity-taxonomy.sql` | One-off category clean-up |
 
 ## Data flow
 
@@ -190,7 +189,7 @@ The first number is for an official release: a version that is finished enough t
 
 ## Screenshots
 
-`node scripts/wiki-headers.cjs` draws the page headers. All pictures are of 2.0.0, in light mode at phone size, with demo content. The numbered boxes come from `marks` in the script. `node e2e/pictures.cjs` takes them all again, or only the ones you name (`node e2e/pictures.cjs home filter`). It starts the app against the stand-in for Supabase and uses the network only for map squares. Run it when the interface changes, look at the result, and commit it.
+All pictures are of 2.0.0, in light mode at phone size, with demo content. The numbered boxes come from `marks` in the script. `node e2e/pictures.cjs` takes them all again, or only the ones you name (`node e2e/pictures.cjs home filter`). It starts the app against the stand-in for Supabase and uses the network only for map squares. Run it when the interface changes, look at the result, and commit it.
 
 README pictures live in `docs/readme/` and wiki pictures in `docs/wiki/images/`.
 
