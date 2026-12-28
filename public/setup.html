@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#173f2c" />
+    <title>Make SideQuest your own</title>
+    <link rel="icon" type="image/svg+xml" href="/sidequest-logo.svg" />
+    <link rel="stylesheet" href="/setup.css" />
+  </head>
+  <body>
+    <main>
+      <img src="/sidequest-logo.svg" alt="" width="64" height="64" />
+      <h1>Make SideQuest your own</h1>
+      <p class="lead">Your own copy of the app, your own database, your own web address. Nobody else is in between, the maker of SideQuest included. The free plans of GitHub, Supabase and Vercel are enough for one person.</p>
+      <p>It takes no programming, only some clicking and pasting. A computer is easier than a phone.</p>
+
+      <ol>
+        <li>
+          <h2>Copy the code</h2>
+          <p>Make a free account at <a href="https://github.com/signup" target="_blank" rel="noreferrer">GitHub</a>. Then open SideQuest there and choose <b>Fork</b>, <b>Create fork</b>. That is your copy.</p>
+          <p><a class="button" id="repo" href="https://github.com/HoltropAF/sideQuest" target="_blank" rel="noreferrer">Open SideQuest on GitHub</a></p>
+        </li>
+        <li>
+          <h2>Make your database</h2>
+          <p>Make a free account at <a href="https://supabase.com/dashboard" target="_blank" rel="noreferrer">Supabase</a> and choose <b>New project</b>. Pick a name, a password and a region near you. Give it a minute to start.</p>
+          <p>Open <b>SQL Editor</b> in the menu, paste the text below and press <b>Run</b>. It should say “Success”.</p>
+          <p><button type="button" id="copy">Copy the set-up text</button> <span id="copied" role="status"></span></p>
+          <details><summary>See what it does</summary><pre id="sql">Open /setup.sql to read it.</pre></details>
+        </li>
+        <li>
+          <h2>Note two values</h2>
+          <p>In Supabase, open <b>Project Settings</b>. Under <b>Data API</b> is the <b>Project URL</b>; under <b>API Keys</b> is the <b>publishable</b> key. Keep both at hand.</p>
+          <p class="warn">Never use the <b>secret</b> or <b>service_role</b> key. That one opens everything.</p>
+        </li>
+        <li>
+          <h2>Put it online</h2>
+          <p>Make a free account at <a href="https://vercel.com/new" target="_blank" rel="noreferrer">Vercel</a> with your GitHub account. Choose your copy of SideQuest and press <b>Import</b>. Before you deploy, open <b>Environment Variables</b> and add these two, with your own values:</p>
+          <table>
+            <tr><th>Name</th><th>Value</th></tr>
+            <tr><td><code>VITE_SUPABASE_URL</code></td><td>the Project URL</td></tr>
+            <tr><td><code>VITE_SUPABASE_PUBLISHABLE_KEY</code></td><td>the publishable key</td></tr>
+          </table>
+          <p>Press <b>Deploy</b>. After a minute you get your own address, such as <code>my-sidequest.vercel.app</code>.</p>
+        </li>
+        <li>
+          <h2>Tell Supabase your address</h2>
+          <p>Back in Supabase, open <b>Authentication</b>, <b>URL Configuration</b>. Put your new address, with <code>https://</code>, in <b>Site URL</b> and add it under <b>Redirect URLs</b>. Otherwise the sign-in link in your email goes nowhere.</p>
+        </li>
+        <li>
+          <h2>Sign in, and close the door</h2>
+          <p>Open your address, choose <b>Sign in</b> and use the email address of your Supabase account. The first link makes your account.</p>
+          <p>Then, in Supabase, open <b>Authentication</b>, <b>Sign In / Providers</b> and switch off <b>Allow new users to sign up</b>. From then on it is only yours.</p>
+        </li>
+        <li>
+          <h2>Put it on your phone</h2>
+          <p>Open your address on your phone and add it to your home screen: <b>Install app</b> in Chrome, or <b>Share</b>, <b>Add to Home Screen</b> on an iPhone.</p>
+        </li>
+      </ol>
+
+      <h2>Later</h2>
+      <p><b>New versions:</b> open your copy on GitHub and choose <b>Sync fork</b>. Vercel then updates your app by itself. When “What’s new” mentions the database, run the set-up text once more; it is safe to repeat.</p>
+      <p><b>Something does not work:</b> see <a href="https://github.com/HoltropAF/sideQuest/blob/main/docs/wiki/Setup-guide.md" target="_blank" rel="noreferrer">the longer guide</a>. A free Supabase project pauses when nobody uses it for a while; open its dashboard to wake it.</p>
+      <p>Names of buttons at GitHub, Supabase and Vercel change now and then. If one is called something else, look for the word that comes closest.</p>
+      <p><a href="/">Back to SideQuest</a></p>
+    </main>
+    <script src="/setup.js"></script>
+  </body>
+</html>

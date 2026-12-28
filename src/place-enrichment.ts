@@ -1,0 +1,63 @@
+type PlaceEnrichment = {
+  latitude: number;
+  longitude: number;
+  address: string;
+  website?: string;
+  price?: string;
+  locationAccuracy: "verified";
+};
+
+export const placeEnrichment: Record<string, PlaceEnrichment> = {
+  "Efteling": { latitude: 51.6499584, longitude: 5.0477212, address: "Europalaan 1, 5171 KW Kaatsheuvel", website: "https://www.efteling.com/en/address-route", locationAccuracy: "verified" },
+  "De Efteling": { latitude: 51.6499584, longitude: 5.0477212, address: "Europalaan 1, 5171 KW Kaatsheuvel", website: "https://www.efteling.com/en/address-route", locationAccuracy: "verified" },
+  "Rijksmuseum": { latitude: 52.3596632, longitude: 4.8842791, address: "Museumstraat 1, 1071 XX Amsterdam", website: "https://www.rijksmuseum.nl/", locationAccuracy: "verified" },
+  "Walibi": { latitude: 52.4400089, longitude: 5.7658911, address: "Spijkweg 30, 8256 RJ Biddinghuizen", website: "https://www.walibi.nl/nl/plan-je-bezoek/route-parkeren", locationAccuracy: "verified" },
+  "Holy moli trip (interactive)": { latitude: 51.5888088, longitude: 4.7746901, address: "Torenstraat 17, 4811 XV Breda", website: "https://holymolybreda.nl/", locationAccuracy: "verified" },
+  "Allround Amsterdam": { latitude: 52.3396174, longitude: 4.8928387, address: "Europaboulevard 1B, 1079 PC Amsterdam", website: "https://www.theallout.com/", locationAccuracy: "verified" },
+  "Buitenspelen voor volwassenen": { latitude: 52.075551, longitude: 5.1068634, address: "Europalaan 2B, 3526 KS Utrecht", website: "https://www.vechtclub.nl/", locationAccuracy: "verified" },
+  "Cocktail workshop Harry Potter": { latitude: 52.0803948, longitude: 4.3353818, address: "Prinses Beatrixlaan 400, 2595 BK Den Haag", website: "https://elixerroom.nl/", locationAccuracy: "verified" },
+  "Epoxy workshop": { latitude: 52.3338141, longitude: 4.9655611, address: "Visseringweg 1A, 1112 AS Diemen", website: "https://www.epoxywinkel.nl/epoxy-basis-workshop", locationAccuracy: "verified" },
+  "Keramiek schilderen Momento": { latitude: 51.5871194, longitude: 4.7730349, address: "Minderbroedersstraat 8, 4811 LX Breda", website: "https://momentocafe.nl/", price: "€40 p.p.", locationAccuracy: "verified" },
+  "NOX activiteiten": { latitude: 52.0830538, longitude: 5.098241, address: "Admiraal Helfrichlaan 6, 3527 KV Utrecht", website: "https://theteambuilding.nl/", locationAccuracy: "verified" },
+  "Thomas Eindhoven cocktails": { latitude: 51.436976, longitude: 5.4804283, address: "Stratumseind 23, 5611 EN Eindhoven", website: "https://thomaseindhoven.nl/cocktailworkshop", price: "€29.50–54.50 p.p.", locationAccuracy: "verified" },
+  "H'Art Museum": { latitude: 52.3656522, longitude: 4.9022137, address: "Amstel 51, 1018 EJ Amsterdam", website: "https://hartmuseum.nl", price: "€15–25 p.p.", locationAccuracy: "verified" },
+  "LAB111 cinema": { latitude: 52.3636724, longitude: 4.8672486, address: "Arie Biemondstraat 111, 1054 PD Amsterdam", website: "https://www.lab111.nl/", price: "€10–20 p.p.", locationAccuracy: "verified" },
+  "Indonesian cooking class": { latitude: 52.364067, longitude: 4.8526588, address: "Hoofdweg 141, 1057 CN Amsterdam", website: "https://amsterdamcookingworkshops.com/indonesian-cooking-class/", locationAccuracy: "verified" },
+  "Fabus": { latitude: 52.3699766, longitude: 4.8666781, address: "De Clercqstraat 105H, 1053 AH Amsterdam", website: "https://www.fabusamsterdam.com/", price: "€15–35 p.p.", locationAccuracy: "verified" },
+  "Massimo Gelato": { latitude: 52.3680843, longitude: 4.8665062, address: "Jan Hanzenstraat 13–15, 1053 SJ Amsterdam", website: "https://www.massimogelato.com/west", price: "€4–10 p.p.", locationAccuracy: "verified" },
+  "Bar Centraal": { latitude: 52.3673157, longitude: 4.8664302, address: "Ten Katestraat 16, 1053 CE Amsterdam", website: "https://barcentraal.nl/", price: "€20–45 p.p.", locationAccuracy: "verified" },
+  "Bar Oldenhof": { latitude: 52.3696519, longitude: 4.8802963, address: "Elandsgracht 84, 1016 TZ Amsterdam", price: "€15–30 p.p.", locationAccuracy: "verified" },
+  "Los Pilones": { latitude: 52.3731441, longitude: 4.9012674, address: "Geldersekade 111, 1011 EN Amsterdam", price: "€25–45 p.p.", locationAccuracy: "verified" },
+  "Door 74": { latitude: 52.365938, longitude: 4.8935926, address: "Reguliersdwarsstraat 74, 1017 BN Amsterdam", website: "https://finddoor74.com", price: "€15–30 p.p.", locationAccuracy: "verified" },
+  "Zushi": { latitude: 52.3669152, longitude: 4.8946547, address: "Amstel 20, 1017 AA Amsterdam", website: "https://zushi.nl/", price: "€25–50 p.p.", locationAccuracy: "verified" },
+  "Ceppi's": { latitude: 52.3627171, longitude: 4.8850714, address: "Lijnbaansgracht 256, 1017 RK Amsterdam", website: "https://www.ceppis.com", price: "€25–50 p.p.", locationAccuracy: "verified" },
+  "Tea KEE Bubble Tea": { latitude: 52.3613652, longitude: 4.882625, address: "Hobbemastraat 3, 1071 XZ Amsterdam", website: "https://teakee.foodticket.nl/foodticket/cgi/bestel.cgi", price: "€4–10 p.p.", locationAccuracy: "verified" },
+  "Rosalia's Menagerie": { latitude: 52.3717192, longitude: 4.8990243, address: "Kloveniersburgwal 20, 1012 CV Amsterdam", website: "https://www.rosalias.amsterdam", price: "€15–35 p.p.", locationAccuracy: "verified" },
+  "Zoku Amsterdam": { latitude: 52.363941, longitude: 4.9067653, address: "Weesperstraat 105, 1018 VN Amsterdam", website: "https://livezoku.com/amsterdam/", price: "€15–35 p.p.", locationAccuracy: "verified" },
+  "Petit Caron": { latitude: 52.3577771, longitude: 4.8887663, address: "Frans Halsstraat 26H, 1072 BR Amsterdam", website: "https://petitcaron.nl", price: "€45–75 p.p.", locationAccuracy: "verified" },
+  "Pesca": { latitude: 52.3727824, longitude: 4.8788592, address: "Rozengracht 133, 1016 LV Amsterdam", website: "https://pesca.restaurant", price: "€45–80 p.p.", locationAccuracy: "verified" },
+  "Il Pecorino": { latitude: 52.3868223, longitude: 4.9086696, address: "Van der Pekplein 11A, 1031 GZ Amsterdam", website: "https://ilpecorino.nl", price: "€25–45 p.p.", locationAccuracy: "verified" },
+  "Bacalar": { latitude: 52.3915102, longitude: 4.9040826, address: "Chrysantenstraat 4, 1031 HT Amsterdam", website: "https://bacalar.amsterdam/", price: "€35–60 p.p.", locationAccuracy: "verified" },
+  "Barracuda": { latitude: 52.3845389, longitude: 4.9282457, address: "Aambeeldstraat 10, 1021 KB Amsterdam", website: "https://www.barracuda.amsterdam", price: "€35–65 p.p.", locationAccuracy: "verified" },
+  "Coba": { latitude: 52.3849793, longitude: 4.9251113, address: "Schaafstraat 4, 1021 KE Amsterdam", website: "https://www.coba-taqueria.com", price: "€25–50 p.p.", locationAccuracy: "verified" },
+  "Lowlander Botanical Bar & Restaurant": { latitude: 52.3820616, longitude: 4.920205, address: "Gedempt Hamerkanaal 201, 1021 KP Amsterdam", website: "https://restaurant.lowlander.nl/", price: "€20–45 p.p.", locationAccuracy: "verified" },
+  "Oedipus Brewing": { latitude: 52.3852252, longitude: 4.9236797, address: "Schaafstraat 21, 1021 KP Amsterdam", website: "https://oedipus.com", price: "€10–30 p.p.", locationAccuracy: "verified" },
+  "De Laatste Kruimel": { latitude: 52.3778362, longitude: 4.887117, address: "Prinsenstraat 22, 1015 DD Amsterdam", website: "https://delaatstekruimel.com/", price: "€5–15 p.p.", locationAccuracy: "verified" },
+  "Wynand Fockink": { latitude: 52.3723195, longitude: 4.8952995, address: "Pijlsteeg 31, 1012 HH Amsterdam", website: "https://wynand-fockink.nl/", price: "€5–20 p.p.", locationAccuracy: "verified" },
+  "Catuabar": { latitude: 52.3592503, longitude: 4.9139745, address: "Andreas Bonnstraat 40H, 1091 BA Amsterdam", price: "€25–50 p.p.", locationAccuracy: "verified" },
+  "Olafbrood": { latitude: 52.3629385, longitude: 4.9270585, address: "Dapperstraat, 1093 BW Amsterdam", price: "€5–15 p.p.", locationAccuracy: "verified" },
+  "Bar Botanique": { latitude: 52.3634486, longitude: 4.9303273, address: "Eerste Van Swindenstraat 581, 1093 LC Amsterdam", price: "€15–35 p.p.", locationAccuracy: "verified" },
+  "IJs van Oost": { latitude: 52.3638692, longitude: 4.9347064, address: "Javastraat 79, 1094 HL Amsterdam", price: "€4–10 p.p.", locationAccuracy: "verified" },
+  "Nieuwe Diep Distillery": { latitude: 52.3620425, longitude: 4.9501675, address: "Flevopark 13, 1095 KE Amsterdam", website: "https://www.nwediep.nl", price: "€10–25 p.p.", locationAccuracy: "verified" },
+  "Damso": { latitude: 52.3013656, longitude: 4.8463217, address: "Dorpsstraat 88, 1182 JG Amstelveen", website: "https://www.damso.nl/", price: "€20–40 p.p.", locationAccuracy: "verified" },
+  "Izakaya Tanuki": { latitude: 52.3026631, longitude: 4.8624811, address: "Pieter Lastmanweg 9, 1181 XG Amstelveen", website: "https://amstelveen.izakayatanuki.com/tanuki-amstelveen/", price: "€25–50 p.p.", locationAccuracy: "verified" },
+  "Taco Lindo West": { latitude: 52.3844956, longitude: 4.8551672, address: "Haarlemmerweg 509, 1055 PL Amsterdam", price: "€10–25 p.p.", locationAccuracy: "verified" },
+  "Wijnbar Clos": { latitude: 52.3566891, longitude: 4.9180423, address: "Beukenplein 50, 1091 ML Amsterdam", website: "https://closamsterdam.nl/", price: "€15–35 p.p.", locationAccuracy: "verified" },
+  "Restaurant De Kas": { latitude: 52.3522924, longitude: 4.9305718, address: "Kamerlingh Onneslaan 3, 1097 DE Amsterdam", website: "https://restaurantdekas.com", price: "€65–110 p.p.", locationAccuracy: "verified" },
+  "Restaurant Kyo": { latitude: 52.3723595, longitude: 4.9020474, address: "Koningsstraat 29, 1011 ET Amsterdam", website: "https://restaurantkyo.nl/", price: "€45–80 p.p.", locationAccuracy: "verified" },
+  "Restaurant Fyr": { latitude: 52.3686253, longitude: 4.9265127, address: "Czaar Peterstraat 21, 1018 NW Amsterdam", website: "https://www.restaurantfyr.nl/", price: "€55–90 p.p.", locationAccuracy: "verified" },
+  "Roest Amsterdam": { latitude: 52.3719904, longitude: 4.9265668, address: "VOC-kade, 1018 LG Amsterdam", price: "€10–30 p.p.", locationAccuracy: "verified" },
+  "Bese Döner Dapperstraat": { latitude: 52.3651214, longitude: 4.9258167, address: "Dapperstraat 4, 1093 BT Amsterdam", price: "€5–15 p.p.", locationAccuracy: "verified" },
+  "Badhuis": { latitude: 52.3635511, longitude: 4.9399238, address: "Javaplein 21, 1095 CJ Amsterdam", website: "https://badhuisamsterdam.nl/", price: "€15–35 p.p.", locationAccuracy: "verified" },
+  "Franggo Oost": { latitude: 52.3632483, longitude: 4.9398153, address: "Javaplein, 1095 CJ Amsterdam", price: "€10–25 p.p.", locationAccuracy: "verified" },
+};

@@ -1,0 +1,70 @@
+/* Home is the map, edge to edge, on one screen: a card at its top, a light fade at its bottom. */
+.app-shell:has(.home-page){padding-bottom:82px}
+.app-shell .home-page{position:relative;height:calc(100vh - 82px);height:calc(100dvh - 82px);min-height:0;overflow:hidden;padding:0;isolation:isolate;--home-rise:24px;--home-dark:color-mix(in srgb,var(--bg-173f2c) 72%,#000)}
+.app-shell .home-page:before{display:none}
+.home-page .real-map-shell{position:absolute;inset:0;margin:0}
+.home-page .map-frame,.home-page .leaflet-map{position:absolute;inset:0;height:auto;border:0;border-radius:0}
+.home-page .leaflet-tile-pane{filter:saturate(.8)}
+/* In the dark look the accent colour is lighter, so the fade takes more black. */
+:root[data-theme="dark"] .home-page{--home-dark:color-mix(in srgb,var(--bg-173f2c) 38%,#000)}
+:root[data-theme="dark"] .home-page .leaflet-tile-pane{filter:invert(1) hue-rotate(180deg) brightness(.9) saturate(.7)}
+/* The credit of the map: one quiet line between the buttons and the Home button, over the fade. */
+.map-credit{position:absolute;z-index:4;left:50%;bottom:31px;translate:-50% 0;color:#b4bdb7;font-size:.7rem;line-height:13px;white-space:nowrap;text-decoration:none;text-shadow:0 1px 3px #000a}
+.home-page .map-count{display:none}
+
+/* The pin of the suggested idea. */
+.home-street-pin{background:none!important;border:0!important}
+.home-street-pin>span{display:grid;place-items:center;width:48px;height:48px;border-radius:50% 50% 50% 4px;rotate:-45deg;background:var(--bg-173f2c);border:3px solid #fff;box-shadow:0 6px 16px var(--bg-173f2c55);animation:home-street-pin-in .5s var(--ease) both}
+.home-street-pin>span.food{background:var(--bd-d95f2d)}
+.home-street-pin b{rotate:45deg;font-size:1.35rem;line-height:1}
+
+/* The top card: the name and the question, the weather, the search, the legend. */
+.home-page .map-tools{position:absolute;z-index:3;left:10px;right:10px;top:10px;display:grid;gap:11px;padding:20px 14px 12px;border-radius:24px;background:var(--bg-fbfcf8);border:1px solid var(--bd-dce3dc);box-shadow:0 8px 22px var(--bg-173f2c33);text-align:left}
+.home-top{display:flex;align-items:center;gap:10px}
+.home-top .brand-logo{width:46px;height:46px;flex:none;border-radius:0}
+.home-top-text{flex:1;min-width:0}
+.home-top-text small{display:block;margin-bottom:1px;font-size:.72rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--fg-56665c)}
+.home-top h1{margin:0;white-space:nowrap;font:700 1.35rem/1.08 Georgia,serif;color:var(--fg-173f2c);letter-spacing:-.035em}
+.home-top .home-weather{flex:none;margin:0;align-items:flex-start;font-size:.8rem;font-weight:800}
+.home-top .home-weather span{display:grid;justify-items:end;line-height:1.15}
+.home-top .home-weather small{font-size:.72rem;font-weight:600;color:var(--fg-56665c)}
+.home-page .map-search-capsule{height:42px;margin:0;padding-right:4px;border-radius:99px;background:var(--bg-ffffff);box-shadow:none}
+/* The filter is a quiet plain icon; its count still stands out when a filter is on. */
+.home-page .map-filter-trigger{border-radius:50%;border:0;background:none;color:var(--fg-56665c)}
+.home-page .map-key{margin:0;justify-content:center;flex-wrap:wrap;gap:4px 14px;font-size:.72rem}
+
+/* The bottom: no card, a light dark fade with one idea and three buttons, kept small
+   and clear of the round Home button. */
+.home-page .map-top{position:absolute;z-index:3;left:0;right:0;bottom:0;padding:156px 14px calc(var(--home-rise) + 26px);background:linear-gradient(transparent,color-mix(in srgb,var(--home-dark) 9%,transparent) 13%,color-mix(in srgb,var(--home-dark) 28%,transparent) 28%,color-mix(in srgb,var(--home-dark) 52%,transparent) 43%,color-mix(in srgb,var(--home-dark) 70%,transparent) 57%,color-mix(in srgb,var(--home-dark) 82%,transparent) 75%,color-mix(in srgb,var(--home-dark) 94%,transparent) 100%);text-align:left;pointer-events:none}
+.home-page .map-top>*{pointer-events:auto}
+.home-suggest{display:grid;gap:8px}
+.home-pick-empty{margin:0;text-align:center;color:#fff;font-size:.8rem}
+.home-pick-main{display:block;width:100%;min-height:44px;padding:0 6px;border:0;background:none;text-align:center;font:inherit;color:#fff;text-shadow:0 1px 6px var(--home-dark);cursor:pointer;animation:home-copy-in .4s var(--ease) both}
+.home-pick-main>span{display:grid;gap:1px;min-width:0}
+.home-pick-main strong{font:700 1.05rem/1.15 Georgia,serif;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.home-pick-main small{font-size:.74rem;color:#ffffffe0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.home-actions{display:grid;grid-template-columns:44px 1fr 44px;gap:8px;align-items:center}
+.home-actions button{display:grid;place-items:center;height:44px;padding:0;border:1.5px solid #ffffff80;border-radius:99px;background:#ffffff33;color:#fff;font:inherit;font-weight:800;font-size:.9rem;cursor:pointer;backdrop-filter:blur(6px)}
+.home-actions button.home-go{background:var(--bd-dff06f);border-color:var(--bd-dff06f);color:var(--on-173f2c)}
+.home-actions button:disabled{opacity:.5}
+.app-shell .home-page .home-add{position:static;width:44px;box-shadow:none}
+.home-die{display:inline-block;font-size:1.3rem;line-height:1;animation:die-roll .7s var(--ease)}
+
+@keyframes home-street-pin-in{from{opacity:0;translate:18px -18px}}
+@keyframes home-copy-in{from{opacity:0;translate:14px 0}}
+.home-top .home-weather b{display:flex;align-items:center;gap:5px}
+@media(max-width:340px){.home-top .home-weather small{display:none}.home-top h1{font-size:1.15rem}.home-top .brand-logo{width:40px;height:40px}}
+
+
+
+/* Small secrets on the map: what the big pin holds, and the gold X. */
+.home-street-pin .pin-wears{position:absolute;right:-14px;top:-18px;font-size:1.5rem;font-style:normal;line-height:1;animation:home-street-pin-in .5s var(--ease) both}
+.home-treasure{background:none!important;border:0!important}
+.home-treasure span{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#f4c542;border:3px solid #fff;box-shadow:0 0 0 5px #f4c54255,0 4px 12px #0005;color:#7a4b00;font:800 1.1rem Georgia,serif;animation:treasure-glow 2.4s ease-in-out infinite}
+@keyframes treasure-glow{50%{box-shadow:0 0 0 9px #f4c54233,0 4px 12px #0005}}
+
+/* The dice moves on: a dotted trail to the next idea, whose pin hops into place. */
+.home-trail{animation:home-trail 2.6s ease both}
+@keyframes home-trail{0%{opacity:0;stroke-dashoffset:60}25%,70%{opacity:1}100%{opacity:0;stroke-dashoffset:-60}}
+.home-street-pin>span{animation-name:home-pin-hop;animation-duration:1.05s}
+@keyframes home-pin-hop{0%{opacity:0;translate:0 -70px}45%{opacity:1;translate:0 0}62%{translate:0 -20px}78%{translate:0 0}89%{translate:0 -6px}100%{translate:0 0}}

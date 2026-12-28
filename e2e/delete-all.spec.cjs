@@ -1,0 +1,45 @@
+// "Delete all data" empties this device only: nothing in Supabase changes.
+const assert = require('node:assert/strict');
+const { UID, makeDb, device, sleep, get, click, goTab } = require('./stub.cjs');
+const ID = '11111111-1111-4111-8111-111111111111';
+const PHOTO = 'data:image/jpeg;base64,' + 'D'.repeat(3000);
+(async () => {
+  const db = makeDb();
+  db.objects.set(`${UID}/${ID}/a.jpg`, true);
+  db.activities.push({ id: ID, owner_id: UID, name: 'Lantern walk', remark: 'idea', categories: ['Other'], locations: [], visited_at: '2026-10-01', personal_note: 'nice', photo_paths: [`${UID}/${ID}/a.jpg`], created_at: '2026-01-01' });
+  db.saved.push({ owner_id: UID, activity_id: ID });
+  const { browser, page } = await device(db, { storage: { 'sq-visits': [{ id: 'v1', itemId: 'hart', date: '2026-05-01', rating: 4, note: 'n', privateNote: 'secret', photos: [PHOTO] }], 'sq-items': [{ id: 'own-1', kind: 'activity', name: 'Draft thing', category: 'Other', area: '', note: '', draft: true }] } });
+  await sleep(3500);
+  await goTab(page, 'settings');
+  await click(page, '#settings-tab-data');
+  // Delete all data is under the Advanced row.
+  await click(page, '.fold summary', 'Advanced');
+  await click(page, '.delete-visit', 'Delete all data');
+  const sheet = await page.$eval('[role=dialog]', (e) => e.textContent);
+  assert.match(sheet, /2 visits, with 1 ratings and 1 private notes/);
+  assert.ok(await page.$eval('[role=dialog] input', (e) => e.disabled), 'typing waits for the backup');
+  await page.evaluate(() => { HTMLAnchorElement.prototype.click = function () { window.__downloaded = this.download; }; });
+  await click(page, '[role=dialog] button', 'Download a backup');
+  await sleep(1500);
+  assert.match(await page.evaluate(() => window.__downloaded), /^sidequest-backup-/);
+  await page.type('[role=dialog] input', 'delete');
+  assert.ok(await page.$eval('[role=dialog] .delete-visit', (e) => e.disabled), 'lower case does not count');
+  await page.$eval('[role=dialog] input', (e) => e.select());
+  await page.keyboard.press('Backspace');
+  await page.type('[role=dialog] input', 'DELETE');
+  const writes = () => db.log.filter((l) => !l.startsWith('GET') && !/object\/(sign|list)|auth/.test(l));
+  const before = writes().length;
+  console.log('ok a backup and the word DELETE are both required');
+  await Promise.all([page.waitForNavigation({ waitUntil: 'networkidle0' }), click(page, '[role=dialog] .delete-visit').catch(() => {})]);
+  await sleep(3000);
+  assert.deepEqual(await get(page, 'sq-visits') || [], []);
+  assert.deepEqual(await get(page, 'sq-items') || [], []);
+  assert.equal(await page.evaluate(() => Object.keys(localStorage).some((k) => k.startsWith('sb-'))), false);
+  assert.ok((await page.evaluate(async () => (await indexedDB.databases()).map((d) => d.name))).every((name) => name !== 'sidequest') || (await get(page, 'sq-photo-copy'))?.count === 0);
+  assert.equal(writes().length, before);
+  assert.ok(db.log.includes('POST /auth/v1/logout?scope=local'));
+  assert.deepEqual([db.activities.length, db.saved.length, db.objects.size, db.activities[0].personal_note], [1, 1, 1, 'nice']);
+  console.log('ok the device is empty and signed out; Supabase is exactly as it was');
+  assert.deepEqual(page.errors, []);
+  await browser.close();
+})().catch((e) => { console.error(e); process.exit(1); });

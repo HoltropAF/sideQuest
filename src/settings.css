@@ -1,0 +1,218 @@
+/* Settings: tabs joined to one panel, choices that are all in view, and real switches. */
+.settings-page [role=tabpanel]:not([hidden]){padding:4px 12px 16px;border:1px solid var(--bd-dce3dc);border-top:0;border-radius:0 0 16px 16px;background:var(--bg-ffffff)}
+.settings-page [role=tabpanel] .settings-section:first-child{margin-top:16px}
+.settings-page .settings-choice{border-radius:14px;margin-bottom:8px}
+.settings-page .settings-choice span b{font-size:.86rem}
+.settings-page .settings-choice span small{font-size:.76rem}
+
+/* A row of choices: the chosen one is filled. */
+.segmented{display:flex;gap:3px;padding:3px;border-radius:13px;background:var(--bg-eef3e8)}
+.segmented button{flex:1 1 0;min-width:0;min-height:44px;display:flex;align-items:center;justify-content:center;gap:6px;padding:6px 8px;border:1px solid transparent;border-radius:10px;background:none;color:var(--fg-56665c);font:inherit;font-size:.8rem;font-weight:700;cursor:pointer}
+.segmented button[aria-checked=true]{background:var(--bg-ffffff);border-color:var(--bd-cfd8cd);color:var(--fg-173f2c);font-weight:800;box-shadow:0 2px 6px var(--bg-173f2c12)}
+
+/* Accent colours: a dot and a name each, in a grid. */
+.segmented.swatches{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));background:none;padding:0;gap:6px}
+.segmented.swatches button{justify-content:flex-start;padding:6px 10px;border-color:var(--bd-dce3dc);background:var(--bg-ffffff)}
+.segmented.swatches button[aria-checked=true]{border-color:var(--bd-173f2c);box-shadow:0 0 0 1.5px var(--bd-173f2c)}
+.swatch{flex:none;width:18px;height:18px;border-radius:50%;border:2px solid var(--bd-ffffff);box-shadow:0 0 0 1px var(--bd-cfd8cd)}
+
+/* The two Home buttons, shown as they look in the bar. */
+.segmented.home-buttons button{flex-direction:column;gap:5px;padding:9px 8px}
+.home-preview{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;overflow:hidden;background:var(--bg-f4f4f1)}
+.home-preview img{width:100%;height:100%;object-fit:cover;display:block}
+.home-preview.star{background:var(--bg-173f2c);color:var(--bd-dff06f)}
+
+/* A switch. */
+.switch{flex:none;display:grid;align-items:center;width:52px;min-height:44px;padding:0;border:0;background:none;cursor:pointer}
+.switch i{display:block;width:46px;height:26px;border-radius:99px;background:var(--bd-cfd8cd);position:relative;transition:background .18s ease}
+.switch i:after{content:"";position:absolute;left:3px;top:3px;width:20px;height:20px;border-radius:50%;background:#fff;box-shadow:0 1px 3px #0005;transition:translate .18s ease}
+.switch[aria-checked=true] i{background:var(--bd-173f2c)}
+.switch[aria-checked=true] i:after{translate:20px 0}
+.switch:disabled{opacity:.5}
+
+/* The star Home button in the bottom bar. */
+.bottom-nav .home-button.star{padding:0;display:grid;place-items:center;background:var(--bg-173f2c);color:var(--bd-dff06f);border:4px solid var(--bg-ffffff);box-shadow:0 0 0 2px var(--bd-dce3dc);filter:none;opacity:1}
+.bottom-nav .home-button.star.selected{box-shadow:0 0 0 3px var(--bd-173f2c),0 0 0 6px var(--bd-dff06f)}
+
+/* The logo's greens and the painted compass turn with the accent colour. */
+.logo-green,.bottom-nav .home-button img,.home-preview img{filter:hue-rotate(calc(var(--shift,0) * 1deg))}
+.bottom-nav .home-button:not(.selected) img{filter:hue-rotate(calc(var(--shift,0) * 1deg))}
+.profile-logo{width:52px;height:52px;padding:4px;border-radius:13px;background:var(--bg-fbfcf8)}
+
+/* The version, the update check and What's new, in one line under the title. */
+.settings-page .settings-head{margin-bottom:8px}
+.version-bar{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin:0 2px 14px}
+.version-bar .version-line{white-space:nowrap;margin:0 auto 0 0;text-align:left;font-size:.78rem;font-weight:700}
+.version-bar{flex-wrap:nowrap}.version-bar .version-status{order:9}.version-bar:has(.version-status){flex-wrap:wrap}.version-bar button{position:relative;flex:none;min-height:36px;padding:6px 10px;white-space:nowrap;border:1px solid var(--bd-cfd8cd);border-radius:99px;background:var(--bg-ffffff);color:var(--fg-173f2c);font:inherit;font-size:.76rem;font-weight:800;cursor:pointer}
+.version-bar .version-status{flex:1 1 100%;margin:0;font-size:.76rem;color:var(--fg-56665c)}
+
+/* A folded row: its name, its current value and a chevron. It opens in place. */
+.fold{margin-bottom:8px;border:1px solid var(--bd-dce3dc);border-radius:14px;background:var(--bg-fffdf8)}
+.fold>summary{display:flex;align-items:center;gap:10px;min-height:52px;padding:8px 14px;cursor:pointer;list-style:none}
+.fold>summary::-webkit-details-marker{display:none}
+.fold>summary b{font-size:.86rem;color:var(--fg-173f2c)}
+.fold>summary em{margin-left:auto;display:flex;align-items:center;gap:6px;font-style:normal;font-size:.78rem;color:var(--fg-56665c);text-align:right}
+.fold>summary:after{content:"›";flex:none;font-size:1.2rem;line-height:1;color:var(--fg-56665c);transition:rotate .18s ease}
+.fold>summary b:only-child{margin-right:auto}
+.fold[open]>summary:after{rotate:90deg}
+.fold-body{display:grid;gap:10px;padding:0 14px 14px}
+.fold-body>p{margin:0;font-size:.76rem;line-height:1.4;color:var(--fg-56665c)}
+.fold-body select{width:100%;min-height:44px}
+.fold-body .settings-choice{margin:0;padding:8px 0 0;border:0;border-top:1px solid var(--bd-dce3dc);border-radius:0;background:none}
+.fold em .swatch{width:14px;height:14px}
+
+/* Sections placed inside a folded row lose their own heading and spacing. */
+.fold-body .settings-section{margin:0}
+.fold-body .settings-section>h2{display:none}
+.fold-body .privacy-note,.fold-body .settings-storage-note{margin:0}
+
+/* The profile card: initials or the logo, the name as a button, the status. */
+.profile-initials{display:grid;place-items:center;width:52px;height:52px;border-radius:50%;background:var(--bg-dff06f);color:var(--on-173f2c);font:700 1.2rem Georgia,serif}
+.profile-name{min-width:0;padding:0;border:0;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
+.profile-name strong{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.profile-form{display:grid;gap:12px;margin-top:4px}
+.profile-form input{min-height:44px;padding:8px 12px;border:1px solid var(--bd-dce3dc);border-radius:12px;background:var(--bg-ffffff);color:var(--fg-173f2c);font:inherit}
+.home-found-map{position:relative;display:block;height:150px;border-radius:14px;background:var(--bg-eef5e9);overflow:hidden}
+.home-found-map .map-thumb-pin{width:26px;height:26px;margin:-32px 0 0 -13px;border-width:3px}
+.pop-card .home-found{color:inherit}
+.home-found-list{display:grid;gap:6px}
+.home-found-list button{min-height:44px;padding:8px 12px;border:1px solid var(--bd-dce3dc);border-radius:12px;background:transparent;color:inherit;font:inherit;font-size:.82rem;line-height:1.4;text-align:left}
+.home-found-list button[aria-checked=true]{border-color:var(--bd-173f2c);box-shadow:inset 0 0 0 1px var(--bd-173f2c);font-weight:700}
+
+/* Three numbers on the Data tab. */
+.data-tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.data-tiles div{display:grid;gap:2px;padding:10px 8px;border:1px solid var(--bd-dce3dc);border-radius:12px;background:var(--bg-ffffff);text-align:center}
+.data-tiles b{font:700 1.3rem Georgia,serif;color:var(--fg-173f2c)}
+.data-tiles small{font-size:.72rem;color:var(--fg-56665c)}
+
+/* Install, feedback and help as one list, and a credits line. */
+.settings-credits{margin:18px 4px 0;text-align:center;font-size:.72rem;line-height:1.5;color:var(--fg-56665c)}
+.profile-panel>.profile-initials{padding:0;border:0;font-size:1.2rem}
+
+/* ── Like MyRecipes and SetTracker: binder tabs joined to a tinted panel, flat rows
+   with a value on the right, and small switches. These rules come last and win. ── */
+.settings-page{--set-panel:color-mix(in srgb,var(--bd-dff06f) 20%,var(--bg-ffffff));--set-line:color-mix(in srgb,var(--bg-173f2c) 50%,var(--bd-dce3dc));--set-rule:color-mix(in srgb,var(--bg-173f2c) 14%,var(--set-panel))}
+.settings-page .settings-tabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:3px;margin:12px 0 0;border-bottom:1px solid var(--set-line);overflow:visible}
+.settings-page .settings-tabs button{position:relative;min-width:0;min-height:0;height:36px;margin:0;padding:0 2px;border:1px solid color-mix(in srgb,var(--fg-173f2c) 38%,transparent);border-bottom:0;border-radius:8px 8px 0 0;background:color-mix(in srgb,var(--bg-173f2c) 32%,var(--set-panel));color:var(--fg-173f2c);font-size:.78rem;font-weight:600;box-shadow:none}
+.settings-page .settings-tabs button+button{margin-left:0}
+.settings-page .settings-tabs button[aria-selected=true]{border-color:var(--set-line);background:var(--set-panel);color:var(--fg-173f2c);font-weight:800;box-shadow:none}
+.settings-page .settings-tabs button[aria-selected=true]:after{content:"";position:absolute;inset:auto 0 -2px;height:2px;background:var(--set-panel);pointer-events:none}
+.settings-page [role=tabpanel]:not([hidden]){padding:6px 16px 18px;border:1px solid var(--set-line);border-top:0;border-radius:0 0 10px 10px;background:var(--set-panel)}
+
+/* Section names, as in the other apps: a small serif heading, not capitals. */
+.settings-page [role=tabpanel] .settings-section{margin-top:18px}
+.settings-page [role=tabpanel] .settings-section>h2,.settings-page [role=tabpanel] .settings-section-title h2{margin:0 0 2px;font:700 .95rem Georgia,serif;letter-spacing:0;text-transform:none;color:var(--fg-173f2c)}
+
+/* Flat rows: the name on the left, the value or a mark on the right, a fine line under. */
+.settings-page [role=tabpanel] .fold,.settings-page [role=tabpanel] .settings-row,.settings-page [role=tabpanel] .settings-choice{margin:0;border:0;border-bottom:1px solid var(--set-rule);border-radius:0;background:none;box-shadow:none}
+.settings-page [role=tabpanel] .settings-row{min-height:52px;padding:9px 2px}
+.settings-page [role=tabpanel] .settings-choice{padding:10px 2px}
+.settings-page [role=tabpanel] .fold>summary{min-height:48px;padding:6px 2px}
+.settings-page [role=tabpanel] .fold>summary b{font-weight:600}
+.settings-page [role=tabpanel] .fold>summary em{color:var(--fg-173f2c);font-weight:700}
+.settings-page [role=tabpanel] .fold-body{padding:2px 2px 14px}
+.settings-page [role=tabpanel] .fold-body .settings-choice{padding:6px 0;border-top:1px solid var(--set-rule);border-bottom:0}
+.settings-page [role=tabpanel] .fold-body .settings-row:last-child,.settings-page [role=tabpanel] .fold-body .fold:last-child{border-bottom:0}
+.settings-page .theme-row{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:14px}
+.settings-page .theme-row .segmented{min-width:0}
+.settings-page .segmented{background:color-mix(in srgb,var(--bg-173f2c) 10%,var(--set-panel))}
+.settings-page .profile-panel{margin-top:14px}
+
+/* The switch of the other apps: a 40 by 24 track in a 48 by 44 tap area. */
+.switch{width:48px;place-items:center}
+.switch i{width:40px;height:24px}
+.switch i:after{width:18px;height:18px}
+.switch[aria-checked=true] i:after{translate:16px 0}
+.settings-page .settings-switch{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px}
+.settings-page .settings-switch span b{font-weight:600;font-size:.88rem}
+.settings-page .settings-switch span small{font-size:.76rem}
+.settings-page [role=tabpanel] .fun-settings{margin-top:0}
+
+/* General: quick links as plain lines, then the credits, kept close together. */
+.quick-list{display:grid;justify-items:start}
+.settings-page [role=tabpanel] .quick-list>h2{margin-bottom:4px}
+.quick-list a{display:flex;align-items:center;gap:4px;min-height:36px;margin-left:10px;color:var(--fg-173f2c);font-size:.84rem;font-weight:600;text-decoration:none}
+.settings-credits{margin:22px 0 2px;text-align:center;font-size:.76rem;line-height:1.35;color:var(--fg-56665c)}
+.credits-logo{display:block;width:38px;height:38px;margin:0 auto 2px}
+.credits-signature{margin:0 0 2px;font:700 1.3rem/1.15 Georgia,serif;color:var(--fg-173f2c)}
+.credits-social{margin:0 -12px;white-space:nowrap;font-size:.72rem;letter-spacing:-.01em}
+@media(max-width:350px){.credits-social{white-space:normal}}
+.credits-social a,.credits-afterword a{display:inline-block;padding:5px 0;color:var(--fg-173f2c);font-weight:800;text-decoration:none}
+.credits-social i{padding:0 3px;font-style:normal;opacity:.5}
+.credits-afterword{margin:2px 0 0;font:.84rem/1.4 Georgia,serif}
+
+/* The top of Settings, as in the other apps: the title, then one quiet line with the
+   version and two plain text buttons. */
+.settings-page .settings-head{margin:0 0 2px}
+.settings-page .settings-head h1{margin:0;font-size:2rem}
+.settings-page .version-bar{flex-wrap:nowrap;gap:22px;min-height:36px;margin:0 2px 4px;color:var(--fg-56665c)}
+.settings-page .version-bar:has(.version-status){flex-wrap:wrap;row-gap:0}
+.settings-page .version-bar .version-line{font-size:.74rem;font-weight:600}
+.settings-page .version-bar button{min-height:36px;padding:0;border:0;border-radius:0;background:none;color:var(--fg-173f2c);font-size:.74rem;font-weight:700}
+.settings-page .settings-search{margin-top:2px}
+.settings-page .settings-tabs{margin-top:10px}
+
+/* General: the card, the search, then the quick links, close together. */
+.settings-page [role=tabpanel] .settings-search{margin:10px 0 0}
+.settings-page [role=tabpanel] .settings-search input{background:var(--bg-ffffff)}
+.settings-page [role=tabpanel] .quick-list{margin-top:14px}
+.settings-page [role=tabpanel] .quick-list>h2{margin-bottom:2px}
+.quick-list a{min-height:30px;margin-left:2px;font-size:.82rem}
+.settings-page .settings-tabs{margin-top:6px}
+.settings-page .profile-panel{padding:12px 14px;border-radius:18px}
+/* The quick links line up with the text inside the card and the search above them. */
+.settings-page [role=tabpanel] .quick-list{padding-left:17px}
+.quick-list a{margin-left:0}
+
+/* The two explanations on Profile, as plain text inside one folding row. */
+.fold-text{display:grid;gap:6px;font-size:.78rem;line-height:1.5;color:var(--fg-56665c)}
+.fold-text b{margin-top:4px;font-size:.82rem;color:var(--fg-173f2c)}
+.fold-text p{margin:0}
+.fold-text+.settings-section .privacy-note{font-size:.78rem;line-height:1.5}
+/* Send feedback sits with the quick links, as one of them. */
+.quick-feedback .settings-section{margin:0!important;padding-left:17px}
+.quick-feedback .settings-section>h2{display:none}
+.settings-page [role=tabpanel] .quick-feedback .settings-row{min-height:30px;padding:4px 0;border:0;font-size:.82rem}
+.quick-feedback .settings-row small,.quick-feedback .settings-row strong{display:none}
+.quick-feedback .settings-row b{font-weight:600;font-size:.82rem}
+.quick-feedback .settings-row b:after{content:" ›"}
+
+/* The Logged views, each with a sketch of how it looks. */
+.view-picks{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.view-picks button{display:grid;justify-items:center;gap:3px;padding:10px 6px 9px;border:1px solid var(--set-rule);border-radius:12px;background:var(--bg-ffffff);color:var(--fg-173f2c);font:inherit;text-align:center;cursor:pointer}
+.view-picks button[aria-checked=true]{border-color:var(--bd-173f2c);box-shadow:0 0 0 1.5px var(--bd-173f2c)}
+.view-picks b{font-size:.84rem;font-weight:700}
+.view-picks small{font-size:.72rem;line-height:1.3;color:var(--fg-56665c)}
+
+/* The profile card, light: the dark block was too heavy. */
+.settings-page .profile-panel{background:var(--bg-ffffff);color:var(--fg-173f2c);border:1px solid var(--set-rule)}
+.settings-page .profile-panel small{color:var(--fg-56665c)}
+.settings-page .profile-panel>span:last-child{border-color:var(--bd-cfd8cd);color:var(--fg-56665c)}
+.settings-page .profile-logo{background:none;padding:0;width:44px;height:44px}
+.settings-page .profile-initials{width:44px;height:44px;background:var(--bg-173f2c);color:var(--fg-ffffff)}
+.settings-page .profile-panel{grid-template-columns:44px 1fr auto}
+/* A clear gap before the quick links. */
+.settings-page [role=tabpanel] .quick-list{margin-top:26px}
+/* Room above the title. */
+.settings-page .settings-head{margin-top:18px}
+
+/* Secrets: the flag waves when the logo is tapped five times, and the compass spins when held. */
+.logo-flag{transform-box:fill-box;transform-origin:left center}
+.brand-logo.spin .logo-flag{animation:flag-wave .8s ease-in-out}
+@keyframes flag-wave{20%{transform:skewY(-14deg) scaleX(.92)}45%{transform:skewY(12deg)}70%{transform:skewY(-8deg) scaleX(.96)}}
+.bottom-nav .home-button.spinning>*{animation:compass-spin .9s cubic-bezier(.3,.1,.2,1)}
+@keyframes compass-spin{to{rotate:1080deg}}
+
+/* General fits on one phone screen (360 by 730) without scrolling. */
+.settings-page:has(#settings-tab-general[aria-selected=true]){padding-bottom:0}
+.settings-page [role=tabpanel] .quick-list{margin-top:16px}
+.settings-page [role=tabpanel] .quick-list a,.settings-page [role=tabpanel] .quick-feedback .settings-row{min-height:26px;padding-top:0;padding-bottom:0}
+.settings-page .settings-credits{margin-top:12px}
+.settings-credits .credits-logo{width:30px;height:30px}
+.settings-credits .credits-afterword{margin-top:0;line-height:1.25}
+.settings-credits .credits-afterword a{padding:3px 0}
+
+/* Settings has twice the side margin of the other pages, so its texts are easier to read. */
+.app-shell :is(.collection-page,.memories-page){padding-inline:28px}
+.app-shell .settings-page{padding-inline:40px}
+@media(max-width:400px){.app-shell :is(.collection-page,.memories-page){padding-inline:22px}.app-shell .settings-page{padding-inline:28px}.settings-page .settings-tabs button{font-size:.75rem}}

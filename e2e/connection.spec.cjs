@@ -1,0 +1,32 @@
+// Offline and a paused database each say what is happening, and nothing is lost.
+const assert = require('node:assert/strict');
+const { UID, makeDb, device, sleep, get, click, goTab } = require('./stub.cjs');
+const bar = (page) => page.evaluate(() => document.querySelector('.status-strip')?.textContent || '');
+(async () => {
+  const db = makeDb();
+  db.activities.push({ id: '11111111-1111-4111-8111-111111111111', owner_id: UID, name: 'Lantern walk', remark: 'idea', categories: ['Other'], locations: [], visited_at: '2026-10-01', personal_note: 'nice', photo_paths: [], created_at: '2026-01-01' });
+  const { browser, page } = await device(db);
+  await sleep(1500);
+  assert.equal(await bar(page), '');
+  db.paused = true;
+  await goTab(page, 'activity');
+  await sleep(9000);
+  assert.match(await bar(page), /not answering/);
+  assert.equal((await get(page, 'sq-visits')).length, 1);
+  assert.equal((await get(page, 'sq-remote-rows')).length, 1);
+  console.log('ok a paused database shows a bar and keeps the collection');
+  db.paused = false;
+  await click(page, '.status-strip .strip-action', 'Try again');
+  await sleep(2000);
+  assert.equal(await bar(page), '');
+  console.log('ok Try again clears it');
+  await page.evaluate(() => { Object.defineProperty(navigator, 'onLine', { get: () => false, configurable: true }); window.dispatchEvent(new Event('offline')); });
+  await sleep(300);
+  assert.match(await bar(page), /You are offline/);
+  await page.evaluate(() => { Object.defineProperty(navigator, 'onLine', { get: () => true, configurable: true }); window.dispatchEvent(new Event('online')); });
+  await sleep(1000);
+  assert.equal(await bar(page), '');
+  console.log('ok offline is announced and the bar leaves when back');
+  assert.deepEqual(page.errors, []);
+  await browser.close();
+})().catch((e) => { console.error(e); process.exit(1); });

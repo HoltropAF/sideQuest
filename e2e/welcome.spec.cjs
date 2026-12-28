@@ -1,0 +1,61 @@
+// A new person: the welcome screen, an empty start, the demo and the way out of it.
+const assert = require('node:assert/strict');
+const { makeDb, device, sleep, goTab, click, get } = require('./stub.cjs');
+const fresh = { 'sq-starter': false, 'sq-welcomed': false };
+(async () => {
+  const db = makeDb();
+  let { browser, page } = await device(db, { signedIn: false, storage: fresh });
+  assert.ok(await page.$('.welcome'), 'a new person sees the welcome');
+  // The page that explains how to make your own copy, with the text for the database.
+  assert.match(await page.evaluate(async () => (await fetch('/setup.html')).text()), /Make SideQuest your own/);
+  assert.match(await page.evaluate(async () => (await fetch('/setup.sql')).text()), /create table if not exists public\.sidequest_visits/);
+  assert.equal(await page.$eval('.welcome-actions a', (e) => e.getAttribute('href')), '/setup.html');
+  await click(page, '.welcome button', 'Use it on this device');
+  await sleep(400);
+  assert.equal(await page.$('.welcome'), null);
+  await goTab(page, 'activity');
+  assert.equal((await page.$$('.card-main')).length, 0, 'no ideas to start with');
+  await goTab(page, 'food');
+  assert.equal((await page.$$('.card-main')).length, 0);
+  // Example ideas to tick; they become ordinary ideas of your own.
+  const tick = (names) => page.evaluate((names) => [...document.querySelectorAll('.example-list label')].filter((e) => names.some((n) => e.textContent.includes(n))).forEach((e) => e.click()), names);
+  await click(page, '.load-more', 'Choose from example ideas'); await sleep(300);
+  assert.equal((await page.$$('.example-list label')).length, 20);
+  assert.equal((await page.$$('.example-list input:checked')).length, 0, 'nothing is ticked for you');
+  if (process.env.SHOT) await page.screenshot({ path: process.env.SHOT + 'pick.png' });
+  await tick(['Bacalar', 'Efteling', 'Duke of Tokyo']); await sleep(200);
+  await click(page, '.example-pop .primary', 'Add 3 ideas'); await sleep(500);
+  assert.equal((await page.$$('.card-main')).length, 1, 'one food place');
+  await goTab(page, 'activity');
+  assert.equal((await page.$$('.card-main')).length, 2, 'two activities');
+  const own = await get(page, 'sq-items');
+  assert.ok(own.every((item) => /^[0-9a-f-]{36}$/.test(item.id) && !item.draft), 'they have an id of their own');
+  assert.equal(own.find((item) => item.name.startsWith('Duke')).locations.length, 2);
+  await goTab(page, 'settings');
+  await click(page, '#settings-tab-adding');
+  assert.equal(await page.$('[role=switch][aria-label="Amsterdam starter ideas"]'), null, 'the older list is not offered');
+  await click(page, '.settings-row', 'Choose from example ideas'); await sleep(300);
+  assert.equal((await page.$$('.example-list input:disabled')).length, 3, 'what you have cannot be added twice');
+  await page.keyboard.press('Escape'); await sleep(300);
+  assert.equal(db.log.length, 0, 'nothing is sent without an account');
+  assert.deepEqual(page.errors, []);
+  console.log('ok a new person starts empty and can tick example ideas');
+  await browser.close();
+
+  ({ browser, page } = await device(makeDb(), { signedIn: false, storage: fresh }));
+  await Promise.all([page.waitForNavigation({ waitUntil: 'domcontentloaded' }), click(page, '.welcome button', 'Try the demo first')]);
+  await sleep(2500);
+  assert.equal(await page.$('.welcome'), null);
+  await goTab(page, 'saved');
+  assert.equal((await get(page, 'sq-visits')).length, 3);
+  assert.ok((await page.$$('.quiet-row, .memory-entry')).length > 0, 'the demo has visits');
+  await goTab(page, 'food');
+  assert.equal((await page.$$('.card-main')).length, 5, 'the demo shows the shorter list');
+  if (process.env.SHOT) await page.screenshot({ path: process.env.SHOT + 'demo.png' });
+  await goTab(page, 'settings');
+  await click(page, '#settings-tab-general');
+  await Promise.all([page.waitForNavigation({ waitUntil: 'domcontentloaded' }), click(page, '.demo-note button', 'Exit demo')]);
+  await sleep(2500);
+  console.log('ok the demo has visits and Exit demo ends it');
+  await browser.close();
+})().catch((e) => { console.error(e); process.exit(1); });

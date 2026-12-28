@@ -1,0 +1,21 @@
+/* A stamp on a logged idea, and a new level. */
+.moment{position:fixed;z-index:210;left:50%;top:42%;display:grid;justify-items:center;gap:8px;box-sizing:border-box;width:min(76vw,290px);padding:14px;border-radius:24px;background:var(--bg-ffffff);color:var(--fg-173f2c);box-shadow:0 24px 70px #0007;text-align:center;pointer-events:none;transform:translate(-50%,-50%)}
+.moment strong{font:700 1.15rem/1.2 Georgia,serif;overflow-wrap:anywhere}
+.stamp-card{animation:moment-card 2.1s ease both}
+.stamp-picture{position:relative;overflow:hidden;width:100%;height:160px;border-radius:16px;background:var(--bg-e8f0e5) center/cover}
+.stamp{position:absolute;left:50%;top:50%;z-index:2;display:grid;gap:1px;padding:7px 16px 6px;border:4px double #c43d1f;border-radius:10px;background:#fffdf5d9;color:#c43d1f;font:800 1.5rem/1 Georgia,serif;font-style:normal;letter-spacing:.08em;text-transform:uppercase;animation:stamp-land .5s .45s cubic-bezier(.2,1.4,.4,1) both}
+.stamp small{font:700 .72rem system-ui,sans-serif;letter-spacing:.04em}
+@keyframes stamp-land{from{opacity:0;transform:translate(-50%,-50%) rotate(8deg) scale(2.6)}to{opacity:1;transform:translate(-50%,-50%) rotate(-11deg) scale(1)}}
+@keyframes moment-card{0%{opacity:0;scale:.86}12%,84%{opacity:1;scale:1}26%{scale:.975}100%{opacity:0;scale:.95}}
+.level-up{animation:moment-card 3.4s ease both;background:var(--bg-173f2c);color:#fff}
+.level-up p{margin:0;font-size:.84rem;opacity:.85}.level-up strong{font-size:1.5rem}
+@property --fill{syntax:"<angle>";inherits:false;initial-value:0deg}
+.level-up-ring{display:grid;place-items:center;width:132px;height:132px;border-radius:50%;background:conic-gradient(var(--trail-2) var(--fill),#ffffff2e 0);animation:level-fill 1.3s .2s ease-out both}
+.level-up-ring span{display:grid;place-content:center;width:104px;height:104px;border-radius:50%;background:var(--bg-173f2c);animation:level-pop .5s 1.35s cubic-bezier(.2,1.6,.4,1) both}
+.level-up-ring small{font-size:.76rem;letter-spacing:.1em;text-transform:uppercase}.level-up-ring b{font:700 2.6rem/1 Georgia,serif}
+@keyframes level-fill{to{--fill:360deg}}
+@keyframes level-pop{from{scale:.8}to{scale:1}}
+.level-ring{--fill:var(--to);background:conic-gradient(var(--bd-d95f2d) var(--fill),var(--bd-dce3dc) 0);animation:level-ring 1.1s .15s ease-out both}
+@keyframes level-ring{from{--fill:0deg}to{--fill:var(--to)}}
+@media (prefers-reduced-motion:reduce){.level-ring{animation:none}}
+html[data-motion="reduced"] .level-ring{animation:none}

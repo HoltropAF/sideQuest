@@ -1,0 +1,37 @@
+// The towns the app can place on the map by name. A file of its own: the built-in ideas
+// and places.ts both need it, and they also need each other.
+import { type ItemLocation } from "../types";
+
+export const centralStations: Record<string, ItemLocation> = {
+  amsterdam: { label: "Amsterdam Centraal", address: "Stationsplein, Amsterdam", city: "Amsterdam", latitude: 52.3791283, longitude: 4.900272, kind: "city" },
+  rotterdam: { label: "Rotterdam Centraal", address: "Stationsplein, Rotterdam", city: "Rotterdam", latitude: 51.9244201, longitude: 4.4694127, kind: "city" },
+  utrecht: { label: "Utrecht Centraal", address: "Stationshal, Utrecht", city: "Utrecht", latitude: 52.089312, longitude: 5.110887, kind: "city" },
+  denhaag: { label: "Den Haag Centraal", address: "Koningin Julianaplein, Den Haag", city: "Den Haag", latitude: 52.081058, longitude: 4.324999, kind: "city" },
+  thehague: { label: "Den Haag Centraal", address: "Koningin Julianaplein, Den Haag", city: "Den Haag", latitude: 52.081058, longitude: 4.324999, kind: "city" },
+  haarlem: { label: "Haarlem Centraal", address: "Stationsplein, Haarlem", city: "Haarlem", latitude: 52.387996, longitude: 4.638532, kind: "city" },
+  groningen: { label: "Groningen station", address: "Stationsplein, Groningen", city: "Groningen", latitude: 53.2109237, longitude: 6.5641028, kind: "city" },
+  alkmaar: { label: "Alkmaar station", address: "Stationsweg, Alkmaar", city: "Alkmaar", latitude: 52.6381293, longitude: 4.7406979, kind: "city" },
+  antwerpen: { label: "Antwerpen-Centraal", address: "Koningin Astridplein, Antwerpen", city: "Antwerpen", latitude: 51.2159949, longitude: 4.4211011, kind: "city" },
+  breda: { label: "Breda station", address: "Stationsplein, Breda", city: "Breda", latitude: 51.5951433, longitude: 4.7800231, kind: "city" },
+  nieuwegein: { label: "Nieuwegein City", address: "Stadscentrum, Nieuwegein", city: "Nieuwegein", latitude: 52.0283099, longitude: 5.0796954, kind: "city" },
+  denbos: { label: "'s-Hertogenbosch station", address: "Stationsplein, 's-Hertogenbosch", city: "Den Bosch", latitude: 51.6905164, longitude: 5.2937086, kind: "city" },
+  denbosch: { label: "'s-Hertogenbosch station", address: "Stationsplein, 's-Hertogenbosch", city: "Den Bosch", latitude: 51.6905164, longitude: 5.2937086, kind: "city" },
+  geldermalsen: { label: "Geldermalsen station", address: "Genteldijk, Geldermalsen", city: "Geldermalsen", latitude: 51.8825577, longitude: 5.2714789, kind: "city" },
+  eindhoven: { label: "Eindhoven Centraal", address: "Stationsplein, Eindhoven", city: "Eindhoven", latitude: 51.4429623, longitude: 5.4795265, kind: "city" },
+  hoogeveen: { label: "Hoogeveen station", address: "Stationsplein, Hoogeveen", city: "Hoogeveen", latitude: 52.7335031, longitude: 6.4729673, kind: "city" },
+  zoetemeer: { label: "Zoetermeer station", address: "Nelson Mandelabrug, Zoetermeer", city: "Zoetermeer", latitude: 52.0475562, longitude: 4.476916, kind: "city" },
+  zoetermeer: { label: "Zoetermeer station", address: "Nelson Mandelabrug, Zoetermeer", city: "Zoetermeer", latitude: 52.0475562, longitude: 4.476916, kind: "city" },
+  alphenaandenrijn: { label: "Alphen aan den Rijn station", address: "Stationsplein, Alphen aan den Rijn", city: "Alphen aan den Rijn", latitude: 52.1248061, longitude: 4.6571053, kind: "city" },
+  gouda: { label: "Gouda station", address: "Burgemeester Jamesplein, Gouda", city: "Gouda", latitude: 52.0174245, longitude: 4.7061636, kind: "city" },
+  tilburg: { label: "Tilburg station", address: "Stationspassage, Tilburg", city: "Tilburg", latitude: 51.5606465, longitude: 5.0837958, kind: "city" },
+  oisterwijk: { label: "Oisterwijk station", address: "Stationsplein, Oisterwijk", city: "Oisterwijk", latitude: 51.5821442, longitude: 5.193898, kind: "city" },
+  leiden: { label: "Leiden Centraal", address: "Stationsplein, Leiden", city: "Leiden", latitude: 52.166319, longitude: 4.482286, kind: "city" },
+  annapaulowna: { label: "Anna Paulowna station", address: "Stationsweg, Anna Paulowna", city: "Anna Paulowna", latitude: 52.867721, longitude: 4.811522, kind: "city" },
+  lelystad: { label: "Lelystad Centrum", address: "Stationsplein, Lelystad", city: "Lelystad", latitude: 52.5079328, longitude: 5.4727185, kind: "city" },
+  woerden: { label: "Woerden station", address: "Stationsplein, Woerden", city: "Woerden", latitude: 52.0850884, longitude: 4.8924874, kind: "city" },
+  kaatsheuvel: { label: "Kaatsheuvel", address: "Kaatsheuvel", city: "Kaatsheuvel", latitude: 51.6575, longitude: 5.0347, kind: "city" },
+  biddinghuizen: { label: "Biddinghuizen", address: "Biddinghuizen", city: "Biddinghuizen", latitude: 52.4536, longitude: 5.6936, kind: "city" },
+  beeksebergen: { label: "Beekse Bergen", address: "Beekse Bergen 1, 5081 NJ Hilvarenbeek", city: "Hilvarenbeek", latitude: 51.5260644, longitude: 5.1254689, kind: "exact" },
+  emmeloord: { label: "Pantropica", address: "Oosterringweg 34, 8315 PV Luttelgeest", city: "Luttelgeest", latitude: 52.7590466, longitude: 5.8324408, kind: "exact" },
+  steenbergen: { label: "Landgoed Arcadia", address: "Afgeslechtedijk 12, 4651 RC Steenbergen", city: "Steenbergen", latitude: 51.5895883, longitude: 4.3460337, kind: "exact" },
+};
