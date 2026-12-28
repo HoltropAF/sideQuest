@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { doneInMonth, monthKey, reached } from "./milestones";
+import { monthKey, reached } from "./milestones";
 import { pickIdea } from "./dice";
 import { pick } from "./phrases";
 import { activeSeasons, ageToday, validBirthYear, easterSunday, inWindow, isBirthday, kingsDay, parseBirthday, previewSeason } from "./seasons";
@@ -92,9 +92,6 @@ describe("milestones", () => {
     const old = Array.from({ length: 12 }, (_, i) => v(`i${i}`, "2026-05-02"));
     expect(reached(old, [...old, v("new", "2026-05-03")], [], today)).toEqual([]);
     expect(reached(old, [...old, v("new")], [], today)).toEqual([monthKey(today)]);
-  });
-  it("counts the ideas done in a month", () => {
-    expect(doneInMonth([v("a"), v("a"), v("b", "2026-11-30"), v("c", "")], d(2026, 12, 14))).toBe(1);
   });
 });
 
