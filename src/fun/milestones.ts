@@ -27,9 +27,3 @@ export function reached(before: Logged[], after: Logged[], celebrated: string[],
 }
 
 export const textFor = (key: string) => milestoneText[key] ?? "The first idea this month. Fresh start.";
-
-// How many different ideas were done in a month, for the progress bar.
-export function doneInMonth(visits: Logged[], today: Date): number {
-  const prefix = `${today.getFullYear()}-${String(today.getMonth() + 1).padStart(2, "0")}`;
-  return ideas(visits.filter((visit) => visit.date.startsWith(prefix))).size;
-}
