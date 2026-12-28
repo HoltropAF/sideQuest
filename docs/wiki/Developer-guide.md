@@ -198,7 +198,7 @@ README pictures live in `docs/readme/` and wiki pictures in `docs/wiki/images/`.
 
 The pages in `docs/wiki` are the source; the [wiki on GitHub](https://github.com/HoltropAF/sideQuest/wiki) is a copy. When they change on `main`, the workflow `.github/workflows/wiki.yml` copies them over, so don't edit the wiki itself: the next copy overwrites it.
 
-`scripts/wiki.cjs` writes the pages the way a wiki wants them (names with spaces, full links). The pictures stay in `docs/wiki/images` and are shown from there. To see the result first, run `node scripts/wiki.cjs <folder>` with a checkout of the wiki. A page you remove or rename has to be deleted in the wiki by hand.
+`scripts/wiki.cjs` writes the pages the way a wiki wants them (names with spaces, full links). The pictures stay in `docs/wiki/images` and are shown from there, each by the commit that last changed it, so that nobody keeps seeing an old copy. To see the result first, run `node scripts/wiki.cjs <folder>` with a checkout of the wiki. A page you remove or rename has to be deleted in the wiki by hand.
 
 ## Checks
 
