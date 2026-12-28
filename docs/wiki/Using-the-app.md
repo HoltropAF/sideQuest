@@ -1,163 +1,211 @@
 # Using the app
 
+<p align="center"><img src="../assets/header-trail.png" width="100%" alt="SideQuest: a trail through the hills to a pin with a flag"></p>
+
+[Getting in](#getting-in) · [Finding your way](#finding-your-way-around) · [Your first idea](#your-first-idea) · [Deciding](#decide-what-to-do) · [Logging](#log-a-visit) · [With AI](#add-ideas-with-ai) · [Backups](#keep-your-data-safe) · [Sync](#sync-between-your-devices)
+
 ## Getting in
 
-<img src="images/welcome.png" align="right" hspace="14" width="260" alt="The welcome screen: 1 Use it on this device, 2 Make it your own, 3 Try the demo first">
+<img src="images/welcome.png" align="right" hspace="14" width="34%" alt="The welcome screen: 1 Use it on this device, 2 Make it your own, 3 Try the demo first">
 
-Open [SideQuest](https://side-quest-six-ebon.vercel.app) on your phone or computer. The first time you see a welcome screen with three ways in.
+Open [SideQuest](https://side-quest-six-ebon.vercel.app) on your phone or computer. There are three ways in:
 
-**Use it on this device** **(1)** opens the app with nothing in it. Everything you add stays in this browser. On your own copy this button is **Start my own list**.
+1. **Use it on this device.** The app opens with nothing in it, and what you add stays in this browser.
+2. **Make it your own.** Shows how to get your own copy with your own database, so that your list syncs between your devices.
+3. **Try the demo first.** Fills the app with 20 example ideas and three invented visits. **Exit demo**, at the top of **Settings**, takes it all away again.
 
-**Make it your own** **(2)** explains how to get your own copy with your own database, so that your list syncs between your devices. On your own copy this button is **Sign in**.
+On your own copy, the first two buttons are **Start my own list** and **Sign in**.
 
-**Try the demo first** **(3)** fills the app with 20 example ideas and three invented visits, on this device only. **Exit demo**, at the top of **Settings**, removes it and brings back the welcome screen.
-
-An empty list doesn't have to stay empty: tap **Choose from example ideas** and tick what you like.
-
-To keep the app on your phone like a normal app, open **Settings**, **Data**, **On this device** and tap **Install SideQuest**. If your browser does not offer that, choose **Install app** or **Add to Home Screen** from its menu. On iPhone, open the site in Safari, tap the Share button and choose **Add to Home Screen**.
+> **Start with something.** On an empty list, tap **Choose from example ideas** and tick what you like.
 
 <br clear="all">
+
+<details>
+<summary><b>Put it on your home screen</b></summary>
+<br>
+
+Open **Settings**, **Data**, **On this device** and tap **Install SideQuest**. Does your browser not offer that? Choose **Install app** or **Add to Home Screen** from its menu.
+
+On an iPhone, open the site in Safari, tap the Share button and choose **Add to Home Screen**.
+
+</details>
 
 ## Finding your way around
 
-<img src="images/tab-bar.png" align="right" hspace="14" width="330" alt="The bottom bar: 1 Activities, 2 Food, 3 Home, 4 Memories, 5 Settings">
+<p align="center"><img src="images/tab-bar.png" width="62%" alt="The bottom bar: 1 Activities, 2 Food, 3 Home, 4 Memories, 5 Settings"></p>
 
-Everything hangs off the bar at the bottom. **Activities** **(1)** and **Food** **(2)** are your two lists. The round button in the middle **(3)** takes you Home, which is a map with one suggested idea. **Memories** **(4)** holds what you did, with your badges, and **Settings** **(5)** your preferences and backups.
+| | Button | What you find there |
+| :---: | --- | --- |
+| **1** | **Activities** | Things to do |
+| **2** | **Food** | Places to eat and drink |
+| **3** | **Home** | The map, with one idea for now |
+| **4** | **Memories** | What you did, and your badges |
+| **5** | **Settings** | Colours, backups and sync |
 
-Sheets that slide up close with their **×**, your phone's Back gesture or the Escape key, one at a time. If you filled something in, SideQuest asks **Close without saving?** first.
+Sheets that slide up close with their **×**, your phone's Back gesture or the Escape key. If you filled something in, SideQuest asks **Close without saving?** first.
 
-A line at the top tells you when a new version is ready (**Update now**), when you are offline, when your database does not answer and when changes are waiting to sync. Short messages about what you just did, such as **Saved** or **Undo**, appear at the bottom.
-
-<br clear="all">
+A line at the top tells you when a new version is ready, when you are offline, or when changes are waiting to sync. Short messages such as **Saved** and **Undo** appear at the bottom.
 
 ## Your first idea
 
-<img src="images/add-menu.png" align="right" hspace="14" width="260" alt="The Add to SideQuest menu">
+<p align="center">
+  <img src="images/add-menu.png" align="top" hspace="4" width="38%" alt="The Add to SideQuest menu">
+  <img src="images/add-activity.png" align="top" hspace="4" width="38%" alt="The Add activity form">
+</p>
 
-On Home, tap the **+** at the bottom right (or press and hold it) and pick **Add activity** or **Add food place**. You can also use the **+** button at the top of the **Activities** or **Food** list. **Add draft** opens the activity form so that you can jot something down and finish it later. **Add with AI** is [described below](#add-ideas-with-ai), and **Add log** takes you to **Memories**.
+1. **Tap the +** on Home and pick **Add activity** or **Add food place**. The **+** at the top of **Activities** and **Food** does the same.
+2. **Give it a name** and choose a category.
+3. **Say where.** A city, an address or the name of a place, one per line. Leave it empty and the idea simply isn't on the map.
+4. **Tap Add to SideQuest.** Notes, a website, a price, tags and a cover photo are optional.
 
-<br clear="all">
+No time to finish? **Save as draft** keeps it under **Settings**, **Ideas**. There you can also choose **Step by step**, if you prefer smaller steps to one form.
 
-<img src="images/add-activity.png" align="right" hspace="14" width="260" alt="The Add activity form">
+<details>
+<summary><b>How a place gets its pin</b></summary>
+<br>
 
-Give your idea a name and choose a category. Under **Where can you do it?** (for food, **Address or city**) write a city, an address or a place name, one per line. A large Dutch city or one of a few other known names gets a pin at its station. Anything else is looked up with OpenStreetMap, so the text you type there is sent to that service. If a place cannot be matched, the idea is still saved and you are told. If you leave the box empty, the idea has no location and is left off the map. A draft keeps every line you typed.
+A large Dutch city, or one of a few other known names, gets a pin at its station. Anything else is looked up with OpenStreetMap, so the text you type there is sent to that service. If a place cannot be matched, the idea is still saved and you are told. A draft keeps every line you typed.
 
-Notes, a website, an estimated price, tags and a cover photo link are optional. Tap **Add to SideQuest** to finish, or **Save as draft** to come back to it from the **Ideas** tab of **Settings**.
-
-Prefer smaller steps? On that tab, open **Activity form** or **Food-place form** and choose **Step by step**.
-
-<br clear="all">
+</details>
 
 ## Decide what to do
 
-<img src="images/home.png" align="right" hspace="14" width="260" alt="Home: 1 search, 2 the weather, 3 the suggested idea, 4 the dice, 5 Let's do this, 6 the plus">
+<p align="center"><img src="images/home-pick.png" width="62%" alt="The bottom of Home: 1 the suggested idea, 2 the dice, 3 Let's do this, 4 the plus"></p>
 
-Open Home. At the bottom of the map is one suggested idea **(3)**, with why it fits now: the weather, the distance or the time of day. Ideas you flagged come first and say **On your do-soon list**. What you already did is not suggested.
-
-Not in the mood? The dice **(4)** gives another. **Let's do this** **(5)**, the idea itself or its large pin on the map opens it.
-
-<br clear="all">
+1. **One idea**, with why it fits now: the weather, the distance or the time of day. Ideas you flagged come first, and what you already did stays out.
+2. **The dice.** Not in the mood? Roll another.
+3. **Let's do this** opens it. So does tapping the idea, or its large pin on the map.
+4. **The +** adds something new.
 
 ## Log a visit
 
-<img src="images/log-visit.png" align="right" hspace="14" width="260" alt="The Log this visit form: 1 when, 2 how was it">
+<img src="images/log-visit.png" align="right" hspace="14" width="29%" alt="The Log this visit form: 1 when, 2 how was it">
 
-Open an idea and tap **Log visit**. Choose when it happened **(1)**, give it a rating **(2)** or pick **Not rated**, say whether you would go again and write what made it memorable. You can add up to three photos. **More details** holds who joined, what you spent, a highlight and a private note. Tap **Save memory**. An idea you have done shows your last visit as a card, which opens it, and **Log again** in place of **Log visit**. To change a memory later, swipe it to the right under **Memories**, or tap its **…**.
+Been there? Open the idea and tap **Log visit**.
 
-Every visit you save appears in **Memories**, under **Visits**. The **Badges** side shows what your visits have earned and your level. **Today** and **Yesterday** follow the date on your device.
+1. **When?** Today, yesterday, a date, or **Undetermined** if you don't remember.
+2. **How was it?** One to five, or **Not rated**.
+
+Then say whether you would go again, write down what made it memorable and add up to three photos. **More details** has room for who joined, what you spent, a highlight and a private note.
+
+Tap **Save memory** and you'll find it under **Memories**. The **Badges** side there shows what your visits have earned.
+
+**Going again?** An idea you have done shows your last visit, and its button says **Log again**.
+
+**Something to correct?** Under **Memories**, swipe the visit to the right, or tap its **…**.
 
 <br clear="all">
 
 ## Change or delete an idea
 
-Open the idea, tap **…** at the top and choose **Edit** to change its name, category, places, website, notes, price, tags or cover photo link, then **Save changes**. Its kind stays the same. **Delete** removes it together with its visits, their photos and the favourite, after you confirm in a small card. A message at the bottom offers **Undo** for five seconds; nothing is removed from Supabase before it goes. Deleting one visit or a draft asks no question, only offers **Undo**; deleting several at once asks. Signed in, it is deleted from Supabase too, and a backup does not bring that back.
+Open the idea and tap **…** at the top. **Edit** changes everything except its kind. **Delete** removes it with its visits, their photos and the favourite, after asking once. **Undo** stays at the bottom for five seconds.
 
-Ideas from the built-in list cannot be edited or deleted yet. If you close SideQuest during those five seconds, the delete finishes the next time you open it. Drafts are changed and deleted under **Settings**, **Ideas**.
+<details>
+<summary><b>What happens when you delete</b></summary>
+<br>
+
+Nothing is removed from Supabase before **Undo** has gone. After that it is deleted there too, and a backup does not bring that back. If you close SideQuest during those five seconds, the delete finishes the next time you open it.
+
+Deleting one visit or a draft asks no question and only offers **Undo**; deleting several at once asks. Drafts are under **Settings**, **Ideas**. Ideas from the old built-in list cannot be edited or deleted.
+
+</details>
 
 ## Add ideas with AI
 
-<img src="images/add-ai.png" align="right" hspace="14" width="260" alt="Add with AI">
+<img src="images/add-ai.png" align="right" hspace="14" width="32%" alt="Add ideas with AI: ask your own AI, then paste its answer">
 
-SideQuest has no AI in it; it works together with the one you already use.
+SideQuest has no AI in it. It works together with the one you already use.
 
-1. Tap the plus on Home and choose **Add with AI**. It is also under **Settings**, **Data**, **Restore or import**.
+1. Tap the **+** on Home and choose **Add with AI**.
 2. Type a wish, such as "rainy day ideas near Utrecht", or paste links. Tap **Open ChatGPT**, **Open Claude** or **Copy prompt**.
-3. In the AI, send the prompt. You can add screenshots or photos there, for example of a list or an Instagram post it cannot open.
-4. Copy the whole answer, go back, tap **Paste** and then **Check the ideas**.
-5. You see what is new and what you already have. Tap **Add**; **Undo** stays for ten seconds.
+3. Send the prompt. You can add screenshots or photos there.
+4. Copy the whole answer, come back, tap **Paste** and then **Check the ideas**.
+5. See what is new and what you already have, and tap **Add**. **Undo** stays for ten seconds.
 
-**Use it often?** Tap **Download the skill** at the bottom of that screen, or take it from the [latest release](https://github.com/HoltropAF/sideQuest/releases/latest): `sidequest-ideas-skill.zip` for Claude, `SKILL.md` for the others. It is a small file that teaches an AI the rules once: add it as a skill in Claude or Claude Code, or upload it to a ChatGPT project. After that, "SideQuest ideas from this link" is enough.
+**Use it often?** Give your AI the skill once, and "SideQuest ideas from this link" is enough. Take it from the bottom of that screen or from the [latest release](https://github.com/HoltropAF/sideQuest/releases/latest): `sidequest-ideas-skill.zip` for Claude, `SKILL.md` for the others.
 
-An AI can be wrong. Check the town and the website before you go.
+> An AI can be wrong. Check the town and the website before you go.
+
+<br clear="all">
+
+## More ways to add
+
+**From another app.** On Android, with SideQuest installed, tap **Share** in Instagram, your browser or Google Maps and choose **SideQuest**. The link becomes a draft that you finish in the form. iPhones do not let web apps do this; paste the link under **Add with AI** instead.
+
+<img src="images/import.png" align="right" hspace="14" width="34%" alt="The preview: 3 new ideas, 0 already there">
+
+### Import ideas
+
+A whole list at once, from a SideQuest ideas file (`.json`). It only adds: nothing you have is replaced.
+
+1. Open **Settings**, **Data**, **Restore or import**, **Import ideas from a file**.
+2. Check the preview. What you already have is skipped.
+3. Signed in? Download a backup first, with the button in the preview.
+4. Tap **Add**. **Undo** takes the whole import back for ten seconds.
 
 <br clear="all">
 
-## From another app
+<details>
+<summary><b>The small print of importing</b></summary>
+<br>
 
-On Android, with SideQuest installed, tap **Share** in Instagram, your browser or Google Maps and choose **SideQuest**. Say whether it is an activity or a food place; it is kept as a draft with the link, and the form opens to finish it. iPhones do not let web apps do this; paste the link under **Add with AI** instead.
+A backup is not an ideas file: that goes through **Restore a backup**. An idea counts as already there when it is the same idea, or has the same name in the same town.
 
-## Import ideas
+Nothing is sent before **Undo** has gone. After that, new ideas are also in Supabase, where they can only be removed one at a time. An idea you have logged a visit for in the meantime is kept.
 
-<img src="images/import.png" align="right" hspace="14" width="260" alt="The preview before importing ideas">
+Imported ideas are ordinary activities. Price and "check first" are in the note, and they get a pin at the town's station, for towns SideQuest knows. If anything in the file is unexpected (an unknown field, a link that is not a web address, more than 500 ideas or 1 MB), nothing is added at all.
 
-**Settings**, **Data**, **Restore or import**, **Import ideas from a file** adds a whole list of activities at once. It only ever adds: nothing you have is replaced or removed.
-
-1. Choose a SideQuest ideas file (`.json`). A backup is not one: that goes through **Restore a backup**.
-2. Check the preview. It lists what will be added and counts what is skipped because you already have it (the same idea, or the same name in the same town).
-3. Signed in, download a backup first with the button in the preview. The new ideas are also sent to Supabase, and there they can only be removed one at a time.
-4. Tap **Add**. **Undo** stays at the bottom for ten seconds and takes the whole import back. Nothing is sent before then. An idea you have logged a visit for in the meantime is kept.
-
-Imported ideas are ordinary activities: you can change, delete, favourite and prioritise them. Price and "check first" are in the note. On the map they get a pin at the town's station, for towns SideQuest knows. If anything in the file is unexpected (an unknown field, a link that is not a web address, more than 500 ideas or 1 MB), nothing is added at all.
-
-<br clear="all">
+</details>
 
 ## Keep your data safe
 
-This browser keeps its own copy of your visits, favourites, photos, drafts and ideas. Signed in, your ideas, favourites and visits are in your database too, but private notes, drafts, priority marks and cover pictures are not, so clearing site data or losing the phone can still lose things. Open **Settings**, **Data**, **Keep a copy**, tap **Download backup** and keep the file somewhere else. It contains your notes, private notes and photos, so treat it as private.
+> **Make a backup now and then.** Open **Settings**, **Data**, **Keep a copy** and tap **Download backup**. Keep the file somewhere else than on your phone.
 
-The backup includes photos that are only in Supabase; restoring it uploads nothing a second time. If a photo cannot be fetched, the backup is still made and you are told how many are missing.
+The backup is one file with everything, photos and private notes included, so treat it as private. Without an account it is your only second copy. With sync it still matters: private notes, drafts, priority marks and cover pictures are never in your database.
 
-Under **Settings**, **Data**, **On this device** has **Install SideQuest**, how much room your data takes, whether the photo copy checked out, and **Clear cached data**, which removes only copies that can be fetched again.
+**Bringing it back:** **Restore a backup**, under **Restore or import**, replaces what is on the device with what is in the file. You see both counts and confirm before anything changes.
 
-**Restore a backup**, under **Restore or import**, replaces your added ideas, favourites and visits with what is in the file, and brings back the priority marks, cover pictures, birthday, Fun & motion choices and treasure count saved in it. Before anything changes, SideQuest shows how many of each you have now and how many the backup holds, and asks you to confirm. Download a fresh backup first all the same. Restoring does not remove anything from Supabase. If you are signed in, you are asked again before anything is sent.
+<details>
+<summary><b>More about backups and storage</b></summary>
+<br>
 
-If the browser's storage is full or blocked, SideQuest says that it couldn't save and changes nothing. A form you were filling in stays open.
+**Photos.** The backup includes photos that are only in Supabase; restoring it uploads nothing a second time. If a photo cannot be fetched, the backup is still made and you are told how many are missing.
+
+**Restoring** also brings back the priority marks, cover pictures, birthday, Fun & motion choices and treasure count in the file. Download a fresh backup first all the same. It does not remove anything from Supabase, and if you are signed in you are asked again before anything is sent.
+
+**On this device**, on the same tab, shows how much room your data takes and whether the photo copy checked out. **Clear cached data** there removes only copies that can be fetched again.
+
+**Full or blocked storage.** SideQuest says that it couldn't save and changes nothing. A form you were filling in stays open.
+
+</details>
 
 ## Who can see your data
 
-Only you. Without an account nothing you write leaves your device. The app does ask two services for help: OpenStreetMap for the map and for finding an address you type, and Open-Meteo for the weather, with a place rounded to about a kilometre.
+Only you.
 
-In your own copy, ideas, favourites and visits are also in your own Supabase project, where every row and photo belongs to your account and the database refuses to show it to another. Photos are in a private bucket. Private notes, drafts, priority marks, your birthday and your home address never go there.
+- **On one device**, nothing you write leaves it. The app does ask OpenStreetMap for the map and for an address you type, and Open-Meteo for the weather, with a place rounded to about a kilometre.
+- **On your own copy**, ideas, favourites and visits are also in your own Supabase project. Every row and photo belongs to your account, and the database refuses to show it to another. Private notes, drafts, priority marks, your birthday and your home address never go there.
 
 There are no adverts and no tracking. [Features](Features.md#sync) has the full list of what goes where.
 
-## Sign in to sync
+## Sync between your devices
 
-<img src="images/sign-in.png" align="right" hspace="14" width="260" alt="The sign-in sheet">
+This is for [your own copy](Setup-guide.md). The shared address takes no new accounts.
 
-In **Settings**, on the **Profile** tab, tap **Sign in**, enter your email address and open the link you receive on the same device. This is for your own copy, where the first link makes your account; the shared address takes no new ones. To stop, open the same sheet and tap **Sign out**. That signs out SideQuest on this device only; your other devices stay signed in. What was loaded into **Memories** stays on the device.
+<p align="center">
+  <img src="images/sign-in.png" align="top" hspace="4" width="30%" alt="The sign-in sheet">
+  <img src="images/first-sync.png" align="top" hspace="4" width="30%" alt="Before the first sync: what will be sent">
+  <img src="images/sync-status.png" align="top" hspace="4" width="30%" alt="The Profile tab with the state of sync">
+</p>
 
-<br clear="all">
+1. **Sign in.** Under **Settings**, **Profile**, enter your email address and open the link you get on the same device. The first link makes your account.
+2. **Check what goes.** The first time, SideQuest shows what it is about to send. Tap **Download backup**, then **Start sync**. **Not now** sends nothing; **Review first sync** on **Profile** brings you back.
+3. **See that it worked.** **Profile** says **Up to date**, how many changes are waiting, or what went wrong. **Sync now** tries again straight away.
 
-## The first sync
+**Sign out** is in the same sheet and only counts for this device. What was loaded into **Memories** stays on it. More in [the details of sync](Features.md#sync).
 
-<img src="images/first-sync.png" align="right" hspace="14" width="260" alt="The first sync screen">
-
-The first time a device has something to send, SideQuest stops and shows you how much: new ideas, visits, favourites and photos. It also says when a visit on this device would replace one already in Supabase. Tap **Download backup** and keep the file, then **Start sync**. **Not now** closes the screen and sends nothing; you can come back to it from **Settings**, **Profile**, with **Review first sync**.
-
-If there is nothing to send, you are not asked.
-
-<br clear="all">
-
-## Check that it worked
-
-<img src="images/sync-status.png" align="right" hspace="14" width="260" alt="The Profile tab with the state of sync">
-
-In **Settings**, the card at the top of the **General** tab has a badge that says where things stand. On the **Profile** tab, the line under your account says the same in more words: **Up to date**, how many changes are waiting, or what went wrong and what to do. **Sync now** tries again straight away. **Privacy & sync**, on the same tab, lists what goes to Supabase and what stays here.
-
-Read the [details of sync](Features.md#sync) if you use more than one device.
-
-<br clear="all">
 ## Delete all data
 
-Under **Settings**, **Data**, **Advanced**, **Delete all data** opens one page that shows what will go (including priority marks and cover pictures), and asks you to download a backup and to type **DELETE**, then empties SideQuest on that device and signs it out. Nothing in Supabase is deleted: sign in again and your collection returns. Private notes and drafts come back only from the backup.
+**Settings**, **Data**, **Advanced**, **Delete all data** shows what will go, asks you to download a backup and to type **DELETE**, then empties SideQuest on that device and signs it out.
+
+Nothing in Supabase is deleted: sign in again and your collection returns. Private notes and drafts come back only from the backup.
