@@ -44,45 +44,55 @@ const windy = { ...visit('v0', wind.id, '2026-09-12', 5, 'No doubt about it, thi
 
 // The last text in `tap` is what is tapped last. `marks` are the parts that get a numbered
 // box in the wiki, as the text there refers to them; the README has the same picture without.
+// The wiki shows only what matters: `cut` keeps the open card ('card'), or what is between two
+// heights, and `tall` takes a whole screen on a shorter phone. Its pictures get round corners.
 const nav = { home: 'home', activity: 'activity', food: 'food', memories: 'saved', settings: 'settings' };
 const nav5 = [1, 2, 3, 4, 5].map((n) => `.bottom-nav button:nth-of-type(${n})`);
+const photos = { 'sq-memories-part': 'visits', 'sq-items': [wind, ...items], 'sq-visits': [windy, ...visits.map((entry) => ({ ...entry, date: entry.date.replace('2026', '2025'), photos: entry.id === 'v1' ? [asset('teapot.svg', 'svg+xml')] : [] }))] };
+const view = (name) => ({ tab: 'memories', storage: { ...photos, 'sq-logged-view': name }, tall: 600, scroll: 262 });
+const colour = (accent, theme) => ({ tab: 'home', storage: { 'sq-accent': accent, 'sq-theme': theme }, tall: 600, wait: 3000 });
 const settings = (page) => ({ 'sq-settings-page': page });
 const pictures = {
-  welcome: { storage: { 'sq-welcomed': false, 'sq-items': [], 'sq-visits': [] }, marks: ['.welcome-main', '=Make it your own', '=Try the demo first'] },
-  home: { tab: 'home', to: [WIKI, README], marks: ['.map-search-capsule', '.home-weather', '.home-pick-main', '.home-another', '.home-go', '.home-add'] },
-  'tab-bar': { tab: 'home', marks: nav5, clip: 128 },
-  map: { tab: 'home', type: ['.map-search-capsule input', 'o'] },
-  'map-filters': { tab: 'home', tap: ['.map-filter-trigger'] },
-  'add-menu': { tab: 'home', tap: ['.home-add'] },
-  activities: { tab: 'activity', to: [WIKI, README], marks: ['.round-add', '.filter-button', '.list-tabs', '.item-card button[title*=riority]', '.item-card .heart'] },
-  food: { tab: 'food' },
-  select: { tab: 'activity', tap: ['.select-toggle', '.item-card:nth-of-type(1) .card-main', '=Moonlight canal paddle'] },
-  filter: { tab: 'activity', tap: ['.filter-button', '=Active & adventure'], marks: ['#filter-tab-what', '#filter-tab-where', '#filter-tab-sort', '=Show '] },
-  'filter-order': { tab: 'activity', tap: ['.filter-button', '=Choose which come first'] },
-  details: { tab: 'activity', tap: ['.card-main'], marks: ['.detail-more', '.round-actions', '.detail-actions .primary'] },
-  share: { tab: 'activity', tap: ['.card-main', '.detail-share'], wait: 1500 },
-  'add-photo': { tab: 'activity', tap: ['.card-main', '=Add a photo'] },
-  'add-activity': { tab: 'activity', tap: ['.round-add'] },
-  'log-visit': { tab: 'activity', tap: ['.card-main', '=Log visit'], marks: ['.date-choices', '.rating-choices'] },
-  'add-ai': { tab: 'settings', storage: settings('data'), tap: ['=Restore or import', '=Add ideas with AI'] },
-  import: { tab: 'settings', storage: settings('data'), tap: ['=Restore or import', '=Import ideas from a file'], upload: true },
-  memories: { tab: 'memories', storage: { 'sq-memories-part': 'visits' }, marks: ['.memories-switch', '.filter-button', '.list-tabs', '.quiet-more'] },
-  memory: { to: [README], tab: 'memories', storage: { 'sq-memories-part': 'visits', 'sq-logged-view': 'feed', 'sq-items': [wind, ...items], 'sq-visits': [windy, ...visits.map((entry) => ({ ...entry, date: entry.date.replace('2026', '2025'), photos: entry.id === 'v1' ? [asset('teapot.svg', 'svg+xml')] : [] }))] }, scroll: '.memory-entry' },
-  badges: { tab: 'memories', storage: { 'sq-memories-part': 'badges' }, to: [WIKI, README], marks: ['.level-card', '.near'] },
-  settings: { tab: 'settings', storage: settings('general'), marks: ['.settings-tabs', '.settings-search'] },
+  welcome: { storage: { 'sq-welcomed': false, 'sq-items': [], 'sq-visits': [] }, marks: ['.welcome-main', '=Make it your own', '=Try the demo first'], cut: [90, 610] },
+  home: { tab: 'home', to: [WIKI, README], marks: ['.map-search-capsule', '.home-weather', '.home-pick-main', '.home-another', '.home-go', '.home-add'], tall: 640 },
+  'home-pick': { tab: 'home', marks: ['.home-pick-main', '.home-another', '.home-go', '.home-add'], cut: [470, 760] },
+  'tab-bar': { tab: 'home', marks: nav5, cut: [632, 760] },
+  map: { tab: 'home', type: ['.map-search-capsule input', 'o'], tall: 560 },
+  'add-menu': { tab: 'home', tap: ['.home-add'], cut: 'card' },
+  activities: { tab: 'activity', to: [WIKI, README], marks: ['.round-add', '.filter-button', '.list-tabs', '.item-card button[title*=riority]', '.item-card .heart'], tall: 640 },
+  filter: { tab: 'activity', tap: ['.filter-button', '=Active & adventure'], marks: ['#filter-tab-what', '#filter-tab-where', '#filter-tab-sort', '=Show '], cut: 'card' },
+  details: { tab: 'activity', tap: ['.card-main'], marks: ['.detail-more', '.round-actions', '.detail-actions .primary'], cut: 'card' },
+  share: { tab: 'activity', tap: ['.card-main', '.detail-share'], wait: 1500, cut: 'card' },
+  'add-photo': { tab: 'activity', tap: ['.card-main', '=Add a photo'], cut: 'card' },
+  'add-activity': { tab: 'activity', tap: ['.round-add'], cut: 'card' },
+  'log-visit': { tab: 'activity', tap: ['.card-main', '=Log visit'], marks: ['.date-choices', '.rating-choices'], cut: 'card' },
+  'add-ai': { tab: 'settings', storage: settings('data'), tap: ['=Restore or import', '=Add ideas with AI'], cut: 'card' },
+  import: { tab: 'settings', storage: settings('data'), tap: ['=Restore or import', '=Import ideas from a file'], upload: true, cut: 'card' },
+  memories: { tab: 'memories', storage: { 'sq-memories-part': 'visits' }, marks: ['.memories-switch', '.filter-button', '.list-tabs', '.quiet-more'], tall: 640 },
+  memory: { to: [README], ...view('feed'), scroll: '.memory-entry' },
+  'view-feed': view('feed'),
+  'view-timeline': view('timeline'),
+  'view-scrapbook': view('scrapbook'),
+  badges: { tab: 'memories', storage: { 'sq-memories-part': 'badges' }, to: [WIKI, README], marks: ['.level-card', '.near'], cut: [0, 650] },
+  settings: { tab: 'settings', storage: settings('general'), marks: ['.settings-tabs', '.settings-search'], cut: [30, 600] },
   look: { as: 'settings', to: [README], tab: 'settings', storage: settings('look'), tap: ['=Home button'] },
-  'settings-fun': { tab: 'settings', storage: settings('look'), tap: ['=Fun & motion'] },
-  'settings-drafts': { tab: 'settings', storage: settings('adding') },
-  'settings-data': { tab: 'settings', storage: settings('data'), tap: ['=Keep a copy'] },
-  'sign-in': { tab: 'settings', storage: settings('account'), tap: ['=Sync your list'] },
-  'first-sync': { signedIn: true, tab: 'activity' },
-  'sync-status': { signedIn: true, approved: true, tab: 'settings', storage: settings('account'), wait: 3500 },
+  'settings-look': { tab: 'settings', storage: settings('look'), tap: ['=Home button'], cut: [30, 600] },
+  'settings-data': { tab: 'settings', storage: settings('data'), tap: ['=Keep a copy'], cut: [30, 600] },
+  'sign-in': { tab: 'settings', storage: settings('account'), tap: ['=Sync your list'], cut: 'card' },
+  'first-sync': { signedIn: true, tab: 'activity', cut: 'card' },
+  'sync-status': { signedIn: true, approved: true, tab: 'settings', storage: settings('account'), wait: 3500, cut: [30, 530] },
+  'colour-ocean': colour('ocean', 'light'),
+  'colour-clay': colour('clay', 'light'),
+  'colour-aurora': colour('aurora-dusk', 'dark'),
+  'colour-solarized': colour('solarized', 'dark'),
 };
 
 async function take(browser, name) {
-  const { as = name, to = [WIKI], tab, storage = {}, tap = [], type, upload, signedIn, approved, scroll, marks, clip, wait = 600 } = pictures[name];
+  const { as = name, to = [WIKI], tab, storage = {}, tap = [], type, upload, signedIn, approved, scroll, marks, cut, tall, wait = 600 } = pictures[name];
   const context = await browser.createBrowserContext(), page = await context.newPage();
-  await page.setViewport({ width: 360, height: 760, deviceScaleFactor: 2, isMobile: true, hasTouch: true });
+  const early = tall && !to.includes(README);
+  const phone = { width: 360, height: 760, deviceScaleFactor: 2, isMobile: true, hasTouch: true };
+  await page.setViewport(early ? { ...phone, height: tall } : phone);
   await page.setRequestInterception(true);
   const db = { ...makeDb(), visits: [] };
   page.on('request', (request) => {
@@ -118,16 +128,13 @@ async function take(browser, name) {
     await sleep(700);
   }
   if (type) { await page.type(...type); await sleep(900); }
-  if (scroll) await page.$eval(scroll, (element) => window.scrollBy(0, element.getBoundingClientRect().top - 58));
+  if (scroll > 0) await page.evaluate((by) => window.scrollBy(0, by), scroll);
+  else if (scroll) await page.$eval(scroll, (element) => window.scrollBy(0, element.getBoundingClientRect().top - 58));
   await page.evaluate(() => document.activeElement?.blur());
   await sleep(wait);
-  const save = async (folders) => {
-    const shot = await page.screenshot(clip ? { clip: { x: 0, y: 760 - clip, width: 360, height: clip } } : {});
-    for (const folder of folders) fs.writeFileSync(path.join(root, folder, `${as}.png`), shot);
-  };
-  if (!marks) await save(to);
-  else {
-    if (to.includes(README)) await save([README]);
+  if (to.includes(README)) fs.writeFileSync(path.join(root, README, `${as}.png`), await page.screenshot());
+  if (to.includes(WIKI)) {
+    if (tall && !early) { await page.setViewport({ ...phone, height: tall }); await sleep(900); }
     await page.evaluate((marks) => marks.forEach((target, index) => {
       const all = target[0] === '=' ? [...document.querySelectorAll('button,a')].filter((entry) => entry.textContent.includes(target.slice(1))) : [...document.querySelectorAll(target)];
       const element = all.find((entry) => entry.checkVisibility());
@@ -137,8 +144,16 @@ async function take(browser, name) {
       box.style.cssText = `position:fixed;z-index:2147483647;pointer-events:none;box-sizing:border-box;left:${x}px;top:${y}px;width:${right - x}px;height:${bottom - y}px;border:2.5px solid #df5b32;border-radius:12px`;
       box.innerHTML = `<b style="position:absolute;left:${x < 10 ? -1 : -11}px;top:-11px;width:21px;height:21px;box-sizing:border-box;border:2px solid #fff;border-radius:50%;background:#df5b32;color:#fff;font:700 11px/17px Inter,Arial,sans-serif;text-align:center">${index + 1}</b>`;
       document.body.append(box);
-    }), marks);
-    await save(to.filter((folder) => folder !== README));
+    }), marks || []);
+    const clip = await page.evaluate((cut) => {
+      const { left, top, right, bottom } = cut === 'card' ? [...document.querySelectorAll('[role=dialog]')].filter((entry) => entry.checkVisibility()).at(-1).getBoundingClientRect() : { left: 0, right: innerWidth, top: cut ? cut[0] : 0, bottom: cut ? cut[1] : innerHeight };
+      const x = Math.max(0, left), y = Math.max(0, top);
+      return { x, y: y + scrollY, width: Math.min(innerWidth, right) - x, height: Math.min(innerHeight, bottom) - y };
+    }, cut);
+    const shot = await page.screenshot({ clip, encoding: 'base64' }), frame = await context.newPage();
+    await frame.setViewport({ width: Math.round(clip.width), height: Math.round(clip.height), deviceScaleFactor: 2 });
+    await frame.setContent(`<style>*{margin:0;box-sizing:border-box}div{height:100vh;border-radius:22px;overflow:hidden;background:url(data:image/png;base64,${shot}) 0 0/100% 100%}div:after{content:"";position:fixed;inset:0;border:1.5px solid #b9c8bd;border-radius:22px}</style><div></div>`);
+    fs.writeFileSync(path.join(root, WIKI, `${as}.png`), await frame.screenshot({ omitBackground: true }));
   }
   await context.close();
   console.log(`ok ${name}`);

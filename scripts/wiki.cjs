@@ -14,7 +14,8 @@ for (const name of pages) {
   const text = fs.readFileSync(path.join(from, name), 'utf8')
     .replace(/^# .+\n+/, '')
     .replace(/\]\(\.\.\/\.\.\//g, `](${REPO}`)
-    .replace(/\]\(([A-Z][A-Za-z-]+)\.md(#[\w-]+)?\)/g, (_, page, part = '') => `](${SITE}/wiki/${page}${part})`);
+    .replace(/(\]\(|href=")([A-Z][A-Za-z-]+)\.md(#[\w-]+)?(?=[)"])/g, (_, start, page, part = '') => `${start}${SITE}/wiki/${page}${part}`)
+    .replace(/src="\.\.\//g, `src="${SITE}/raw/main/docs/`);
   const online = text.replace(/images\/([\w-]+\.png)/g, `${SITE}/raw/main/docs/wiki/images/$1`);
   const missing = [...text.matchAll(/images\/([\w-]+\.png)/g)].map((found) => found[1]).filter((image) => !fs.existsSync(path.join(from, 'images', image)));
   if (missing.length) { console.error(`${name} shows pictures that are not there: ${missing.join(', ')}`); process.exit(1); }
