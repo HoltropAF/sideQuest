@@ -4,7 +4,7 @@ Headers for SideQuest, 1600 by 540. The PNG is ready to use; the SVG is the same
 
 | Picture | Where it is used |
 | --- | --- |
-| `header-map.svg` | The header of the README, as `docs/readme/banner.png` |
+| `header-map.svg` | The header of the README and the wiki. It moves, and stands still for people who have motion turned off |
 | `header-trail.png`, `header-trail.svg` | Nowhere yet |
 | `header-signpost.png`, `header-signpost.svg` | Nowhere yet |
 
