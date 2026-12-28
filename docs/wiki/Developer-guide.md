@@ -201,7 +201,7 @@ git clone https://github.com/HoltropAF/sideQuest.wiki.git ../sideQuest.wiki
 node scripts/wiki.cjs ../sideQuest.wiki
 ```
 
-The script writes the pages the way a wiki wants them (names with spaces, links without `.md`) and copies the pictures. Look at the result, then commit and push it from that folder.
+The script writes the pages the way a wiki wants them (names with spaces, full links). The pictures stay in `docs/wiki/images` and are shown from there. Look at the result, then commit and push it from that folder.
 
 ## Checks
 

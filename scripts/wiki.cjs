@@ -1,7 +1,8 @@
 // Writes the pages of docs/wiki into a checkout of the GitHub wiki:
 //   node scripts/wiki.cjs ../sideQuest.wiki
 // A wiki names its pages with spaces and shows that name as the title. Links are written
-// out in full, because a relative one breaks on the wiki's front page.
+// out in full, because a relative one breaks on the wiki's front page. The pictures come from
+// this repository, so the wiki is text only and can also be pasted in by hand.
 const fs = require('fs'), path = require('path');
 
 const from = path.join(__dirname, '../docs/wiki'), to = process.argv[2];
@@ -14,9 +15,9 @@ for (const name of pages) {
     .replace(/^# .+\n+/, '')
     .replace(/\]\(\.\.\/\.\.\//g, `](${REPO}`)
     .replace(/\]\(([A-Z][A-Za-z-]+)\.md(#[\w-]+)?\)/g, (_, page, part = '') => `](${SITE}/wiki/${page}${part})`);
+  const online = text.replace(/images\/([\w-]+\.png)/g, `${SITE}/raw/main/docs/wiki/images/$1`);
   const missing = [...text.matchAll(/images\/([\w-]+\.png)/g)].map((found) => found[1]).filter((image) => !fs.existsSync(path.join(from, 'images', image)));
   if (missing.length) { console.error(`${name} shows pictures that are not there: ${missing.join(', ')}`); process.exit(1); }
-  fs.writeFileSync(path.join(to, name.startsWith('_') ? name : name.replace(/-/g, ' ')), text);
+  fs.writeFileSync(path.join(to, name.startsWith('_') ? name : name.replace(/-/g, ' ')), online);
 }
-fs.cpSync(path.join(from, 'images'), path.join(to, 'images'), { recursive: true });
 console.log(`${pages.length} pages written`);
