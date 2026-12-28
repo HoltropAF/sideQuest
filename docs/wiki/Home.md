@@ -7,10 +7,10 @@ You know the evening. Nobody has plans, somebody asks "what shall we do?", and t
 SideQuest is for that evening. You save the things you want to do and the places you want to eat, whenever you come across them. When you can't decide, it picks one that fits the weather, the distance and the time of day. And once you've been, it keeps the memory: how it was, who came along, and the photos.
 
 <p align="center">
-  <img src="../readme/home.png" align="top" hspace="4" width="22%" alt="Home: the map with one suggested idea">
-  <img src="../readme/activities.png" align="top" hspace="4" width="22%" alt="The list of activities">
-  <img src="../readme/memory.png" align="top" hspace="4" width="22%" alt="A memory with a photo and a story">
-  <img src="../readme/badges.png" align="top" hspace="4" width="22%" alt="The badges">
+  <img src="../readme/home.png" align="top" hspace="2" width="22%" alt="Home: the map with one suggested idea">
+  <img src="../readme/activities.png" align="top" hspace="2" width="22%" alt="The list of activities">
+  <img src="../readme/memory.png" align="top" hspace="2" width="22%" alt="A memory with a photo and a story">
+  <img src="../readme/badges.png" align="top" hspace="2" width="22%" alt="The badges">
 </p>
 
 **[Open SideQuest](https://side-quest-six-ebon.vercel.app)** on your phone and tap **Use it on this device** to begin. You don't need an account. If you'd rather look around first, **Try the demo first** fills it with example ideas, and **Exit demo** clears them away again.

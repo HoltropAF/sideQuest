@@ -6,9 +6,14 @@ This page follows one idea, a paper lantern workshop, from the moment you hear a
 
 ## Getting in
 
-<img src="images/welcome.png" align="right" hspace="14" width="34%" alt="The welcome screen: 1 Use it on this device, 2 Make it your own, 3 Try the demo first">
+<p align="center">
+  <img src="images/welcome.png" align="top" width="32%" alt="The welcome screen: 1 Use it on this device, 2 Make it your own, 3 Try the demo first">
+  <img src="images/examples.png" align="top" width="32%" alt="Example ideas to tick">
+  <img src="images/tab-bar.png" align="top" width="32%" alt="The bottom bar: 1 Activities, 2 Food, 3 Home, 4 Memories, 5 Settings">
+  <br><i>Begin, pick a few examples, and find your way with the bar at the bottom</i>
+</p>
 
-Open [SideQuest](https://side-quest-six-ebon.vercel.app) and you're asked how you want to begin.
+Open [SideQuest](https://side-quest-six-ebon.vercel.app), the picture on the left, and you're asked how you want to begin.
 
 **Use it on this device** **(1)** is the quickest. The app opens, your list is empty, and everything you add stays in this browser.
 
@@ -17,8 +22,6 @@ Open [SideQuest](https://side-quest-six-ebon.vercel.app) and you're asked how yo
 **Try the demo first** **(3)** gives you 20 example ideas and three invented visits to play with. **Exit demo**, at the top of **Settings**, takes it all away again.
 
 An empty list can look a bit sad. Tap **Choose from example ideas**, tick what you like, and it's yours.
-
-<br clear="all">
 
 <details>
 <summary><b>Put it on your home screen</b></summary>
@@ -32,17 +35,17 @@ On an iPhone, open the site in Safari, tap the Share button and choose **Add to 
 
 ## Finding your way around
 
-<p align="center"><img src="images/tab-bar.png" width="62%" alt="The bottom bar: 1 Activities, 2 Food, 3 Home, 4 Memories, 5 Settings"></p>
-
-Everything hangs off the bar at the bottom. **Activities** **(1)** and **Food** **(2)** are your two lists: things to do, and places to eat and drink. The round button in the middle **(3)** brings you Home, to the map. **Memories** **(4)** is where you look back, and **Settings** **(5)** has the colours, backups and sync.
+Everything hangs off the bar at the bottom, numbered in the picture on the right above. **Activities** **(1)** and **Food** **(2)** are your two lists: things to do, and places to eat and drink. The round button in the middle **(3)** brings you Home, to the map. **Memories** **(4)** is where you look back, and **Settings** **(5)** has the colours, backups and sync.
 
 Whatever slides up over the screen closes with its **×** or with your phone's Back gesture. If you had filled something in, SideQuest asks before it throws that away.
 
 ## Save your first idea
 
 <p align="center">
-  <img src="images/add-menu.png" align="top" hspace="4" width="36%" alt="The Add to SideQuest menu">
-  <img src="images/add-activity.png" align="top" hspace="4" width="36%" alt="The Add activity form">
+  <img src="images/add-menu.png" align="top" width="32%" alt="The Add to SideQuest menu">
+  <img src="images/add-activity.png" align="top" width="32%" alt="The Add activity form">
+  <img src="images/list.png" align="top" width="32%" alt="The idea on the Activities list">
+  <br><i>Tap the +, fill in the form, and it is on your list</i>
 </p>
 
 Someone tells you about a workshop where you fold your own paper lantern. Tap the **+** on Home, choose **Add activity**, and type its name. Pick a category, and say where it is: an address, the name of the place, or just the city. That puts it on the map. If you leave the place empty, the idea is still saved; it just has no pin.
@@ -59,7 +62,12 @@ A large Dutch city, or one of a few other known names, gets a pin at its station
 
 ## Let it choose
 
-<p align="center"><img src="images/home-pick.png" width="62%" alt="The bottom of Home: 1 the suggested idea, 2 the dice, 3 Let's do this, 4 the plus"></p>
+<p align="center">
+  <img src="images/home-pick.png" align="top" width="32%" alt="Home: 1 the suggested idea, 2 the dice, 3 Let's do this, 4 the plus">
+  <img src="images/home-dice.png" align="top" width="32%" alt="Home after a roll of the dice">
+  <img src="images/going.png" align="top" width="32%" alt="The idea, opened">
+  <br><i>One idea, another roll of the dice, and off you go</i>
+</p>
 
 It's Saturday, it's raining, and nobody has a plan. Open Home. At the bottom is one idea **(1)** that suits the moment, with the reason under its name: it's indoors, it's close by, or you had flagged it as something to do soon. Things you've already done stay out of it.
 
@@ -67,7 +75,12 @@ Not in the mood? Roll the dice **(2)** and the map travels to the next one. When
 
 ## Keep the memory
 
-<img src="images/log-visit.png" align="right" hspace="14" width="29%" alt="The Log this visit form: 1 when, 2 how was it">
+<p align="center">
+  <img src="images/log-visit.png" align="top" width="32%" alt="The Log this visit form: 1 when, 2 how was it">
+  <img src="images/log-again.png" align="top" width="32%" alt="An idea with your last visit and Log again">
+  <img src="images/view-feed.png" align="top" width="32%" alt="The memory, with its photo and story">
+  <br><i>Log it, find it back, and enjoy it again later</i>
+</p>
 
 The lantern is folded and it glows. Open the idea and tap **Log visit**.
 
@@ -78,8 +91,6 @@ The part you'll be glad of later is the box below that: what made it memorable. 
 Tap **Save memory** and it's in **Memories**. You may have earned a badge as well.
 
 Went back a second time? The idea now has a button that says **Log again**. To correct something, swipe the visit to the right in **Memories**, or tap its **…**.
-
-<br clear="all">
 
 That's the whole circle: save, choose, go, remember. The rest of this page is for when you need it.
 
@@ -99,7 +110,12 @@ Deleting one visit or a draft asks no question and only offers **Undo**; deletin
 
 ## Let AI do the typing
 
-<img src="images/add-ai.png" align="right" hspace="14" width="32%" alt="Add ideas with AI: 1 ask your own AI, 2 paste its answer">
+<p align="center">
+  <img src="images/add-ai.png" align="top" width="32%" alt="Add ideas with AI: 1 ask your own AI, 2 paste its answer">
+  <img src="images/data-import.png" align="top" width="32%" alt="Settings, Data, with Restore or import open">
+  <img src="images/import.png" align="top" width="32%" alt="The preview: 3 new ideas, 0 already there">
+  <br><i>Ask your AI, or open a file with ideas under Settings, and check the preview</i>
+</p>
 
 You probably have ideas scattered around already: saved Instagram posts, a screenshot of a list, a link from a friend. SideQuest has no AI of its own, but it works well with the one you use.
 
@@ -111,21 +127,15 @@ If you do this often, give your AI the SideQuest skill. After that "SideQuest id
 
 > AI makes things up now and then. Check the town and the website before you get on the train.
 
-<br clear="all">
-
 ### Share a link to SideQuest
 
 On Android, with SideQuest installed, tap **Share** in Instagram, your browser or Google Maps and pick **SideQuest**. The link becomes a draft for you to finish. iPhones don't let web apps do this, so there you paste the link under **Add with AI**.
 
 ### Import ideas
 
-<img src="images/import.png" align="right" hspace="14" width="32%" alt="The preview: 3 new ideas, 0 already there">
-
 Did someone give you a file with SideQuest ideas? Open **Settings**, **Data**, **Restore or import** and choose **Import ideas from a file**. You get a preview first, and what you already have is skipped. Tap **Add**, and if it isn't what you hoped, **Undo** takes the whole lot back for ten seconds.
 
 Nothing you had is replaced. If you're signed in, download a backup first with the button in the preview.
-
-<br clear="all">
 
 <details>
 <summary><b>The small print of importing</b></summary>
@@ -172,9 +182,10 @@ In your own copy, your ideas and visits are also in your own database, which ref
 For this you need [your own copy](Setup-guide.md), because the shared address takes no new accounts. Once you have it, it goes like this.
 
 <p align="center">
-  <img src="images/sign-in.png" align="top" hspace="4" width="30%" alt="The sign-in sheet">
-  <img src="images/first-sync.png" align="top" hspace="4" width="30%" alt="Before the first sync: what will be sent">
-  <img src="images/sync-status.png" align="top" hspace="4" width="30%" alt="The Profile tab with the state of sync">
+  <img src="images/sign-in.png" align="top" width="32%" alt="The sign-in sheet">
+  <img src="images/first-sync.png" align="top" width="32%" alt="Before the first sync: what will be sent">
+  <img src="images/sync-status.png" align="top" width="32%" alt="The Profile tab with the state of sync">
+  <br><i>Sign in, check what goes, and see that it worked</i>
 </p>
 
 **Sign in** under **Settings**, **Profile** with your email address. You get a link by email instead of a password; open it on the same device.

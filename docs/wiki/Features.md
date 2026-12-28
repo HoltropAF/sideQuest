@@ -8,7 +8,12 @@ This page goes through SideQuest the way you do: from the map on Home, past your
 
 ## Home: deciding what to do
 
-<img src="images/home.png" align="right" hspace="14" width="35%" alt="Home: 1 search and filter, 2 the weather, 3 the suggested idea, 4 the dice, 5 Let's do this, 6 the plus">
+<p align="center">
+  <img src="images/home.png" align="top" width="32%" alt="Home: 1 search and filter, 2 the weather, 3 the suggested idea, 4 the dice, 5 Let's do this, 6 the plus">
+  <img src="images/map.png" align="top" width="32%" alt="The map while searching">
+  <img src="images/map-filters.png" align="top" width="32%" alt="The filter of the map">
+  <br><i>Home, the map while you search, and its filter</i>
+</p>
 
 Home is a map with one question on it: what shall we do?
 
@@ -20,19 +25,13 @@ At the top you can search your places **(1)**, with the filter in the same field
 
 It isn't quite random. What you flagged as a priority comes first and says **On your do-soon list**. After that SideQuest looks at the weather, so you get indoor ideas in the rain. It looks at the distance, if you allow your location, which is worked out on your phone and not sent anywhere. And it looks at the clock: no whole-day outings at eight in the evening. There's still some luck in it, or you'd see the same idea every time.
 
-<br clear="all">
-
 ### The map
-
-<img src="images/map.png" align="right" hspace="14" width="28%" alt="The map while searching: pins for activities, food and logged places">
 
 The large pin is the idea of the moment and the dots are everything else you saved. Activities have your own colour, food is orange, and a tick means you've been there. A star stands for a city, for ideas where you didn't give an address; tap it to see which ones.
 
 Start typing in the search field and the map shows what it finds. The filter narrows it to certain kinds or towns, or to what you've done.
 
 Things to do at home have no place on a map, unless you fill in your **Home** under **Settings**, **Profile**. Then the map goes there when it suggests an evening in.
-
-<br clear="all">
 
 <details>
 <summary><b>How the weather picks its place</b></summary>
@@ -44,7 +43,12 @@ The weather is for where you are if your browser may share your location, and ot
 
 ## Activities and Food: your lists
 
-<img src="images/activities.png" align="right" hspace="14" width="29%" alt="Activities: 1 add, 2 filter, 3 the tabs, 4 the flag, 5 the heart">
+<p align="center">
+  <img src="images/activities.png" align="top" width="32%" alt="Activities: 1 add, 2 filter, 3 the tabs, 4 the flag, 5 the heart">
+  <img src="images/food.png" align="top" width="32%" alt="The Food list">
+  <img src="images/filter.png" align="top" width="32%" alt="The filter: 1 What, 2 Where, 3 Sort, 4 the button with the result">
+  <br><i>Activities, Food, and the filter they share</i>
+</p>
 
 There are two lists that work the same way: one for things to do and one for places to eat and drink. A cooking class counts as something to do.
 
@@ -54,34 +58,26 @@ Add an idea with the **+** **(1)**. The search box looks through names, areas an
 
 If your list is still empty, **Choose from example ideas** offers 20 ideas in the Netherlands to pick from. It's also under **Settings**, **Ideas**.
 
-<br clear="all">
-
 ### Filter
 
-<img src="images/filter.png" align="right" hspace="14" width="26%" alt="The filter: 1 What, 2 Where, 3 Sort, 4 the button with the result">
-
-Choose what you feel like **(1)** and where **(2)**, and tick as many as you want. Workshops *or* games, *in* Utrecht: that's two ticks in the first tab and one in the second. The numbers show how many ideas each has, and the button at the bottom **(4)** how many are left. **Sort** **(3)** puts them in order.
+The filter is the picture on the right above. Choose what you feel like **(1)** and where **(2)**, and tick as many as you want. Workshops *or* games, *in* Utrecht: that's two ticks in the first tab and one in the second. The numbers show how many ideas each has, and the button at the bottom **(4)** how many are left. **Sort** **(3)** puts them in order.
 
 Do you always use the same few categories? **Choose which come first** pins four of them at the top.
 
-<br clear="all">
-
 ### An idea
 
-<img src="images/details.png" align="right" hspace="14" width="27%" alt="An idea: 1 the menu, 2 the round buttons, 3 Log visit">
+<p align="center">
+  <img src="images/details.png" align="top" width="32%" alt="An idea: 1 the menu, 2 the round buttons, 3 Log visit">
+  <img src="images/add-photo.png" align="top" width="32%" alt="The card to add a photo">
+  <img src="images/share.png" align="top" width="32%" alt="The card to share an idea">
+  <br><i>An idea, a photo for it, and a card to share</i>
+</p>
 
 Tap an idea to open it. The round buttons **(2)** are for going there: the route in Google Maps, the website, or sharing it with whoever is coming along. **Log visit** **(3)** is for afterwards. Behind the **…** **(1)** are **Edit** and **Delete**.
 
 An idea without a photo shows its spot on the map. One for at home gets a small landscape with a drawing that suits it, and if you look closely, the sky in it does what the sky outside is doing.
 
-<br clear="all">
-
 ### Photos and sharing
-
-<p align="center">
-  <img src="images/add-photo.png" align="top" hspace="4" width="32%" alt="The card to add a photo">
-  <img src="images/share.png" align="top" hspace="4" width="32%" alt="The card to share an idea">
-</p>
 
 **Add a photo** starts you off with **Search Google Images**, with the name and town filled in. Hold the picture you like, copy it, come back and tap **Paste**. Your own photos work too, of course.
 
@@ -99,31 +95,29 @@ A copied picture or one from your phone, and the priority marks, stay on this de
 
 ## Memories: looking back
 
-<img src="images/memories.png" align="right" hspace="14" width="29%" alt="Memories: 1 Visits or Badges, 2 the filter, 3 All and Favourites, 4 the menu of a memory">
+<p align="center">
+  <img src="images/memories.png" align="top" width="32%" alt="Memories: 1 Visits or Badges, 2 the filter, 3 All and Favourites, 4 the menu of a memory">
+  <img src="images/view-timeline.png" align="top" width="32%" alt="Memories as a timeline">
+  <img src="images/view-scrapbook.png" align="top" width="32%" alt="Memories as a scrapbook">
+  <br><i>The quiet list, the timeline and the scrapbook</i>
+</p>
 
 Everything you logged is here, month by month. Tap a memory to open its idea, or use its **…** **(4)** to change it. You can search and filter **(2)** here as well, or see only your favourites **(3)**. The switch at the top **(1)** takes you to your badges.
 
-A quiet list isn't everyone's idea of nostalgia. Under **Settings**, **Look**, **Memories view** there are six ways to look back: **List**, **Feed**, **Timeline**, **Scrapbook**, **Chapters** and **Deck**. Here are three of them.
-
-<br clear="all">
-
-<p align="center">
-  <img src="images/view-feed.png" align="top" hspace="4" width="30%" alt="Memories as a feed">
-  <img src="images/view-timeline.png" align="top" hspace="4" width="30%" alt="Memories as a timeline">
-  <img src="images/view-scrapbook.png" align="top" hspace="4" width="30%" alt="Memories as a scrapbook">
-</p>
-
-<p align="center"><i>Feed, Timeline and Scrapbook</i></p>
+A quiet list isn't everyone's idea of nostalgia. Under **Settings**, **Look**, **Memories view** there are six ways to look back: **List**, **Feed**, **Timeline**, **Scrapbook**, **Chapters** and **Deck**. Three of them are in the pictures above.
 
 ### Badges
 
-<img src="images/badges.png" align="right" hspace="14" width="25%" alt="Badges: 1 your level, 2 what is closest to unlocking">
+<p align="center">
+  <img src="images/badges.png" align="top" width="32%" alt="Badges: 1 your level, 2 what is closest to unlocking">
+  <img src="images/badge.png" align="top" width="32%" alt="One badge and its steps">
+  <img src="images/badges-all.png" align="top" width="32%" alt="All badges">
+  <br><i>Your level, one badge up close, and the collection</i>
+</p>
 
 Go out often enough and you start collecting badges. There are thirty-one: for places, food, friends, streaks and a few that stay secret until you stumble on them. Most come in steps, from Bronze to Diamond.
 
 Together they make up your level **(1)**, which begins at Wanderer and ends at Living legend. **Closest to unlocking** **(2)** shows the three you've almost got, which is a fine excuse for one more side quest. Tap any badge to see how to earn it.
-
-<br clear="all">
 
 <details>
 <summary><b>How badges are counted</b></summary>
@@ -150,9 +144,10 @@ Swipe over the title or the tabs to go to the next tab. Every delete can be undo
 ## Settings: making it yours
 
 <p align="center">
-  <img src="images/settings.png" align="top" hspace="4" width="30%" alt="Settings, General: 1 the tabs, 2 search">
-  <img src="images/settings-look.png" align="top" hspace="4" width="30%" alt="Settings, the Look tab">
-  <img src="images/settings-data.png" align="top" hspace="4" width="30%" alt="Settings, the Data tab">
+  <img src="images/settings.png" align="top" width="32%" alt="Settings, General: 1 the tabs, 2 search">
+  <img src="images/settings-look.png" align="top" width="32%" alt="Settings, the Look tab">
+  <img src="images/settings-data.png" align="top" width="32%" alt="Settings, the Data tab">
+  <br><i>General, Look and Data</i>
 </p>
 
 Settings has five tabs **(1)**. **General** has your name, the links and who built it. **Profile** is for signing in, your birthday and your home. **Look** is the fun one, with the colours. **Ideas** is about how you add things, and keeps your drafts. **Data** has your backups.
@@ -162,13 +157,11 @@ You don't have to remember any of that: **Search settings** **(2)** finds every 
 ### Colours
 
 <p align="center">
-  <img src="images/colour-ocean.png" align="top" hspace="4" width="22%" alt="SideQuest in Ocean">
-  <img src="images/colour-clay.png" align="top" hspace="4" width="22%" alt="SideQuest in Clay">
-  <img src="images/colour-aurora.png" align="top" hspace="4" width="22%" alt="SideQuest in Aurora Dusk, dark">
-  <img src="images/colour-solarized.png" align="top" hspace="4" width="22%" alt="SideQuest in Solarized, dark">
+  <img src="images/colour-ocean.png" align="top" width="32%" alt="SideQuest in Ocean">
+  <img src="images/colour-aurora.png" align="top" width="32%" alt="SideQuest in Aurora Dusk, dark">
+  <img src="images/colour-solarized.png" align="top" width="32%" alt="SideQuest in Solarized, dark">
+  <br><i>Ocean, Aurora Dusk and Solarized</i>
 </p>
-
-<p align="center"><i>Ocean, Clay, Aurora Dusk and Solarized</i></p>
 
 SideQuest starts out in **Forest**, and there are seven other colours: **Ocean**, **Plum**, **Clay**, three Auroras, and **Solarized** for those who know it from their code editor. All of them come in light and dark. There's a ninth as well, but you'll have to find it.
 
