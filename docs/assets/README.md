@@ -1,6 +1,6 @@
 # Pictures to use later
 
-Headers for SideQuest, 1600 by 540. The PNG is ready to use; the SVG is the same drawing, sharp at any size and open to edit.
+Headers for SideQuest, 1600 by 540. Each one is an SVG: sharp at any size and open to edit. The trail and the signpost also have a PNG of the same drawing; the map does not, because it moves.
 
 | Picture | Where it is used |
 | --- | --- |
