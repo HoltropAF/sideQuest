@@ -1,31 +1,24 @@
 # Features
 
-<p align="center"><img src="../assets/header-signpost.png" width="100%" alt="SideQuest: a signpost to something fun, something tasty and back home"></p>
+<p align="center"><img src="images/header-features.png" width="100%" alt="Features: everything it can do, screen by screen"></p>
 
-[Home](#home-deciding-what-to-do) · [Activities and Food](#activities-and-food-your-lists) · [Memories](#memories-what-you-did) · [Badges](#badges) · [Gestures](#gestures) · [Settings](#settings-making-it-yours) · [Colours](#colours) · [Fun](#fun-and-motion) · [Sync](#sync) · [Privacy](#privacy)
+This page goes through SideQuest the way you do: from the map on Home, past your lists, to your memories and the settings. If you haven't used it yet, [Using the app](Using-the-app.md) is a nicer place to start.
+
+[Home](#home-deciding-what-to-do) · [Your lists](#activities-and-food-your-lists) · [Memories](#memories-looking-back) · [Settings](#settings-making-it-yours) · [Sync](#sync) · [Privacy](#privacy)
 
 ## Home: deciding what to do
 
-<img src="images/home.png" align="right" hspace="14" width="36%" alt="Home: 1 search and filter, 2 the weather, 3 the suggested idea, 4 the dice, 5 Let's do this, 6 the plus">
+<img src="images/home.png" align="right" hspace="14" width="35%" alt="Home: 1 search and filter, 2 the weather, 3 the suggested idea, 4 the dice, 5 Let's do this, 6 the plus">
 
-Home is a map with one question: what shall we do?
+Home is a map with one question on it: what shall we do?
 
-1. **Search** your places, or open the filter with the button in the field.
-2. **The weather**, with the nearest city SideQuest knows.
-3. **One idea** you have not done yet, and why it fits now.
-4. **The dice** gives another, and the map travels along.
-5. **Let's do this** opens the idea. Finish it for a small celebration.
-6. **The +** adds an activity, a food place, a draft or a log.
+At the bottom is the answer, one idea **(3)** you haven't done yet. If it doesn't appeal, the dice **(4)** gives another and the map travels along. **Let's do this** **(5)** opens it. When you've really gone and logged it, a small celebration follows.
+
+At the top you can search your places **(1)**, with the filter in the same field, and see the weather **(2)**. The **+** **(6)** adds something new from wherever you are.
 
 ### Why this idea
 
-Ideas you flagged come first and say **On your do-soon list**. After that it looks at:
-
-- **The weather:** indoor ideas in the rain, outdoor ones when it is warm.
-- **The distance**, if you allow your location. This is worked out on your device.
-- **The time:** no whole-day ideas in the evening, and day trips at the weekend.
-
-There is some luck in it too, so you don't start with the same idea every time.
+It isn't quite random. What you flagged as a priority comes first and says **On your do-soon list**. After that SideQuest looks at the weather, so you get indoor ideas in the rain. It looks at the distance, if you allow your location, which is worked out on your phone and not sent anywhere. And it looks at the clock: no whole-day outings at eight in the evening. There's still some luck in it, or you'd see the same idea every time.
 
 <br clear="all">
 
@@ -33,18 +26,11 @@ There is some luck in it too, so you don't start with the same idea every time.
 
 <img src="images/map.png" align="right" hspace="14" width="28%" alt="The map while searching: pins for activities, food and logged places">
 
-Drag to move, two fingers to zoom. The suggested idea has a large pin; your other places are dots.
+The large pin is the idea of the moment and the dots are everything else you saved. Activities have your own colour, food is orange, and a tick means you've been there. A star stands for a city, for ideas where you didn't give an address; tap it to see which ones.
 
-| Pin | What it is |
-| --- | --- |
-| Your colour | An activity |
-| Orange | A food place |
-| A tick | Somewhere you have been |
-| A star | Only the city is known; tap it for the ideas there |
+Start typing in the search field and the map shows what it finds. The filter narrows it to certain kinds or towns, or to what you've done.
 
-While you search or filter, the map shows what was found instead of the suggestion. The filter has **What** and **Where**, and **Show** for only addresses, only towns, favourites or what you have done.
-
-Ideas without a place are not on the map. Fill in your **Home** under **Settings**, **Profile**, and the map goes there when the suggestion is something to do at home.
+Things to do at home have no place on a map, unless you fill in your **Home** under **Settings**, **Profile**. Then the map goes there when it suggests an evening in.
 
 <br clear="all">
 
@@ -58,34 +44,25 @@ The weather is for where you are if your browser may share your location, and ot
 
 ## Activities and Food: your lists
 
-<img src="images/activities.png" align="right" hspace="14" width="34%" alt="Activities: 1 add, 2 filter, 3 the tabs, 4 the flag, 5 the heart">
+<img src="images/activities.png" align="right" hspace="14" width="29%" alt="Activities: 1 add, 2 filter, 3 the tabs, 4 the flag, 5 the heart">
 
-Two lists that work the same way. Cooking classes and tastings are activities; places to eat and drink are food.
+There are two lists that work the same way: one for things to do and one for places to eat and drink. A cooking class counts as something to do.
 
-1. **Add** an idea.
-2. **Filter** the list. A number shows how many filters are on, and one line under the search box clears them.
-3. **Tabs:** everything, your favourites, what you have done, and your priorities.
-4. **The flag** marks what you really want to do soon. Home suggests it first.
-5. **The heart** makes it a favourite.
+Each idea has two marks. The heart **(5)** is for what you love. The flag **(4)** is for what you really want to do soon, and Home will suggest that first. The tabs **(3)** show you just those, or everything you've done.
 
-The search box looks in names, areas and notes. Longer lists show twenty at a time.
+Add an idea with the **+** **(1)**. The search box looks through names, areas and notes. For anything more precise there's the **Filter** **(2)**.
 
-**An empty list?** **Choose from example ideas**, there and under **Settings**, **Ideas**, has 20 ideas in the Netherlands. Tick what you like and it becomes your own, to change or delete.
+If your list is still empty, **Choose from example ideas** offers 20 ideas in the Netherlands to pick from. It's also under **Settings**, **Ideas**.
 
 <br clear="all">
 
 ### Filter
 
-<img src="images/filter.png" align="right" hspace="14" width="28%" alt="The filter: 1 What, 2 Where, 3 Sort, 4 the button with the result">
+<img src="images/filter.png" align="right" hspace="14" width="26%" alt="The filter: 1 What, 2 Where, 3 Sort, 4 the button with the result">
 
-1. **What** lists the categories.
-2. **Where** lists the towns, with **At home** and **No place yet**.
-3. **Sort** puts the list in the suggested order, A–Z or Z–A.
-4. **The button** says how many ideas are left, and closes the filter.
+Choose what you feel like **(1)** and where **(2)**, and tick as many as you want. Workshops *or* games, *in* Utrecht: that's two ticks in the first tab and one in the second. The numbers show how many ideas each has, and the button at the bottom **(4)** how many are left. **Sort** **(3)** puts them in order.
 
-Tick as many as you like. Ticks in one tab add up; the two tabs together narrow the list, such as workshops *or* games, *in* Utrecht. The number behind a row is how many ideas it has.
-
-**Choose which come first** pins the four categories you use most, in your own order. **Clear** starts over.
+Do you always use the same few categories? **Choose which come first** pins four of them at the top.
 
 <br clear="all">
 
@@ -93,24 +70,22 @@ Tick as many as you like. Ticks in one tab add up; the two tabs together narrow 
 
 <img src="images/details.png" align="right" hspace="14" width="27%" alt="An idea: 1 the menu, 2 the round buttons, 3 Log visit">
 
-1. **…** has **Edit** and **Delete**.
-2. **The round buttons:** favourite, priority, the route in Google Maps, the website, and share.
-3. **Log visit.** Once you have been, your last visit is shown here and the button says **Log again**.
+Tap an idea to open it. The round buttons **(2)** are for going there: the route in Google Maps, the website, or sharing it with whoever is coming along. **Log visit** **(3)** is for afterwards. Behind the **…** **(1)** are **Edit** and **Delete**.
 
-**No photo?** Then an idea shows its spot on the map. An idea for at home gets a little landscape with a drawing that suits it, and the sky in it follows the weather outside: rain, snow, or a moon at night.
+An idea without a photo shows its spot on the map. One for at home gets a small landscape with a drawing that suits it, and if you look closely, the sky in it does what the sky outside is doing.
 
 <br clear="all">
 
 ### Photos and sharing
 
 <p align="center">
-  <img src="images/add-photo.png" align="top" hspace="4" width="34%" alt="The card to add a photo">
-  <img src="images/share.png" align="top" hspace="4" width="34%" alt="The card to share an idea">
+  <img src="images/add-photo.png" align="top" hspace="4" width="32%" alt="The card to add a photo">
+  <img src="images/share.png" align="top" hspace="4" width="32%" alt="The card to share an idea">
 </p>
 
-**Add a photo** starts with **Search Google Images**, with the name and town filled in. Hold the picture you like, choose **Copy image** or **Copy image address**, come back and tap **Paste**. Or choose one from your phone.
+**Add a photo** starts you off with **Search Google Images**, with the name and town filled in. Hold the picture you like, copy it, come back and tap **Paste**. Your own photos work too, of course.
 
-**Share** makes a card with the picture, the name, the category and the town, and sends it with the website and a map link. Your note, the price and your visits are never on it.
+**Share** turns an idea into a card with its picture, name and town, plus the website and a map link. Your note, the price and your visits stay with you.
 
 <details>
 <summary><b>Where photos are kept</b></summary>
@@ -122,20 +97,13 @@ A copied picture or one from your phone, and the priority marks, stay on this de
 
 </details>
 
-## Memories: what you did
+## Memories: looking back
 
-<img src="images/memories.png" align="right" hspace="14" width="32%" alt="Memories: 1 Visits or Badges, 2 the filter, 3 All and Favourites, 4 the menu of a memory">
+<img src="images/memories.png" align="right" hspace="14" width="29%" alt="Memories: 1 Visits or Badges, 2 the filter, 3 All and Favourites, 4 the menu of a memory">
 
-1. **Visits or Badges.** The app remembers which side you used last.
-2. **Filter** for what, where and the order.
-3. **All**, or only your favourites.
-4. **…** opens the idea, or lets you edit the memory. Deleting it is in the edit form.
+Everything you logged is here, month by month. Tap a memory to open its idea, or use its **…** **(4)** to change it. You can search and filter **(2)** here as well, or see only your favourites **(3)**. The switch at the top **(1)** takes you to your badges.
 
-Tap a row to open its idea. Visits without a date say **Undated** and come last.
-
-### Six ways to look back
-
-The quiet list is the default. Under **Settings**, **Look**, **Memories view** you can choose another: **List**, **Feed**, **Timeline**, **Scrapbook**, **Chapters** or **Deck**.
+A quiet list isn't everyone's idea of nostalgia. Under **Settings**, **Look**, **Memories view** there are six ways to look back: **List**, **Feed**, **Timeline**, **Scrapbook**, **Chapters** and **Deck**. Here are three of them.
 
 <br clear="all">
 
@@ -149,16 +117,11 @@ The quiet list is the default. Under **Settings**, **Look**, **Memories view** y
 
 ### Badges
 
-<img src="images/badges.png" align="right" hspace="14" width="29%" alt="Badges: 1 your level, 2 what is closest to unlocking">
+<img src="images/badges.png" align="right" hspace="14" width="25%" alt="Badges: 1 your level, 2 what is closest to unlocking">
 
-Little trophies that unlock as you use the app.
+Go out often enough and you start collecting badges. There are thirty-one: for places, food, friends, streaks and a few that stay secret until you stumble on them. Most come in steps, from Bronze to Diamond.
 
-1. **Your level**, from Wanderer to Living legend, and the points to the next one.
-2. **Closest to unlocking:** the three badges you are nearest to.
-
-There are thirty-one, in eight groups: Quests, Food & drink, Places, Memories, Friends, Streaks & dates, Collector and Secret. Most have up to five tiers, from Bronze to Diamond.
-
-Tap one to see how to earn it. A secret badge shows as **???** until you have it. A new badge or tier gets confetti, once.
+Together they make up your level **(1)**, which begins at Wanderer and ends at Living legend. **Closest to unlocking** **(2)** shows the three you've almost got, which is a fine excuse for one more side quest. Tap any badge to see how to earn it.
 
 <br clear="all">
 
@@ -172,16 +135,17 @@ They are worked out from your visits, your own ideas, favourites and do-soon fla
 
 </details>
 
-## Gestures
+## Quick gestures
 
-| | Activities and Food | Memories |
+You can do most things with a swipe.
+
+| | On an idea | On a memory |
 | --- | --- | --- |
-| **Swipe right** | Log a visit | Edit |
-| **Swipe left** | Delete your own idea; it asks first | Delete |
-| **Hold**, or **Select** | Pick several, to favourite, flag or delete | Pick several, to favourite or delete |
-| **Swipe over the title or tabs** | The next tab | The next tab |
+| **Swipe right** | Log a visit | Edit it |
+| **Swipe left** | Delete it, if it's your own | Delete it |
+| **Press and hold** | Pick several at once | Pick several at once |
 
-Every delete can be undone for five seconds. In **Memories** swiping a row works in the list and the feed. When signed in, pull down from the top of a screen to sync.
+Swipe over the title or the tabs to go to the next tab. Every delete can be undone for five seconds, and if you're signed in, pulling a screen down syncs it.
 
 ## Settings: making it yours
 
@@ -191,17 +155,9 @@ Every delete can be undone for five seconds. In **Memories** swiping a row works
   <img src="images/settings-data.png" align="top" hspace="4" width="30%" alt="Settings, the Data tab">
 </p>
 
-Five tabs **(1)**, like a binder. Many rows fold open in place and show their current value. Can't find something? **Search settings** **(2)** knows every setting by any word on it.
+Settings has five tabs **(1)**. **General** has your name, the links and who built it. **Profile** is for signing in, your birthday and your home. **Look** is the fun one, with the colours. **Ideas** is about how you add things, and keeps your drafts. **Data** has your backups.
 
-| Tab | What is there |
-| --- | --- |
-| **General** | Your name, search, links to this wiki and to report something, and who built it |
-| **Profile** | Sign in and sync, your **Birthday**, your **Home** on the map, and how your data is handled |
-| **Look** | Light or dark, **Accent colour**, **Home button**, **Fun & motion** and **Memories view** |
-| **Ideas** | One form or step by step, example ideas, and your **Drafts** |
-| **Data** | What is stored, **Keep a copy**, **Restore or import**, **On this device** and **Delete all data** |
-
-Your version is in the line under the title, with **Check for updates** and **What's new**.
+You don't have to remember any of that: **Search settings** **(2)** finds every setting by any word on it. The line under the title shows your version, with **Check for updates** and **What's new**.
 
 ### Colours
 
@@ -214,41 +170,31 @@ Your version is in the line under the title, with **Check for updates** and **Wh
 
 <p align="center"><i>Ocean, Clay, Aurora Dusk and Solarized</i></p>
 
-Eight colours: **Forest**, **Ocean**, **Plum**, **Clay**, three Auroras and **Solarized**, after the well-known VS Code theme. Each works in **Light**, **Dark** and **Auto**, which follows your device. A ninth, **Treasure**, has to be found.
+SideQuest starts out in **Forest**, and there are seven other colours: **Ocean**, **Plum**, **Clay**, three Auroras, and **Solarized** for those who know it from their code editor. All of them come in light and dark. There's a ninth as well, but you'll have to find it.
 
-The whole app moves along, the logo included. The **Home button** can be a painted **Compass**, a **Star**, or a **Trail** in three colours that match.
+The whole app changes along, down to the logo. You can also choose what the Home button looks like: a painted **Compass**, a **Star**, or a **Trail** in colours that match.
 
 ### Fun and motion
 
-Small touches. **Fun & motion**, under **Look**, has a switch for animations, haptics, celebrations and the seasons.
+SideQuest keeps an eye on the calendar. It snows from December until the end of January, there are fireworks on New Year's Day and hearts in Valentine's week, and something is hidden around Easter. King's Day turns a little orange, the last week of October a little spooky, and Sinterklaas says hello. Fill in your birthday and the logo wears a party hat that day.
 
-| When | What |
-| --- | --- |
-| Your first visit, and milestones | Confetti |
-| 1 December to 31 January | Snow |
-| New Year's Day | Fireworks |
-| Valentine's week | Hearts when you finish an idea |
-| Around Easter | A hidden egg |
-| King's Day | An orange tint |
-| 25 to 31 October | A spooky tint, and the odd bat |
-| Sinterklaas | A greeting |
-| Your birthday, if you fill it in | A party hat on the logo, and confetti |
+There's confetti for your first visit and for the milestones after it. And once you've logged ten visits, have a good look at the map near the suggested idea. X marks the spot.
 
-And there is an **X on the map**. Log ten visits and look near the suggested idea. After that it turns up when it likes.
-
-**Reduce motion** follows your device; switch it on to always reduce. Then nothing moves or buzzes, and a celebration is a short line of text.
+If it's too much, **Fun & motion** under **Look** switches it off, bit by bit or all at once. If your phone is set to reduce motion, SideQuest follows that by itself.
 
 ## Sync
 
-On [your own copy](Setup-guide.md), signed in, SideQuest syncs both ways: shortly after a change, and when you reopen it or come back online.
+With [your own copy](Setup-guide.md) and signed in, your devices keep each other up to date. Changes go out shortly after you make them, and again when you reopen the app or come back online. Not everything goes along:
 
-| What | On your device | In Supabase |
+| What | On your device | In your database |
 | --- | :---: | :---: |
-| Your ideas and their favourites | ✓ | ✓ |
-| Visits: date, rating, note, photos, go again, who joined, spend, highlight | ✓ | ✓ |
+| Your ideas and their hearts | ✓ | ✓ |
+| Your visits, with photos, rating, story and who joined | ✓ | ✓ |
 | Private notes | ✓ | – |
-| Drafts, priority marks, your own cover pictures | ✓ | – |
-| Name, birthday, home address, badges found, settings | ✓ | – |
+| Drafts, flags and your own cover pictures | ✓ | – |
+| Your name, birthday, home address and settings | ✓ | – |
+
+No connection? You can still browse, log visits and make backups, and the changes follow later. Only the map, the weather, address lookup and photos that aren't on this device yet have to wait.
 
 <details>
 <summary><b>What happens when something fails or clashes</b></summary>
@@ -266,19 +212,11 @@ Visit dates stored with your collection appear in **Memories**. A stored note wi
 
 </details>
 
-**Offline** everything keeps working: browse, log visits, make backups. Changes sync later. Only the map, the weather, looking up an address and photos that are only in Supabase need a connection.
-
 ## Privacy
 
-SideQuest has no adverts and no tracking.
+There are no adverts and there's no tracking. SideQuest talks to three services, and only for what they're needed for. **OpenStreetMap** sends the piece of map you're looking at, and gets the text of an address you type. **Open-Meteo** gets a spot rounded to about a kilometre and answers with the weather. **Supabase** holds your collection, but only in your own copy and only when you're signed in.
 
-| Service | What it gets |
-| --- | --- |
-| **OpenStreetMap** | The part of the map you look at, and an address you type |
-| **Open-Meteo** | A place rounded to about a kilometre, for the weather |
-| **Supabase** | Your collection, only on your own copy and signed in |
-
-Your birthday, your name and your home address stay on your device; the address is not in a backup either. Cover photos and website links load from wherever they point.
+Your name, birthday and home address stay on your device. The home address isn't even in a backup. Pictures and links you add yourself load from wherever they point.
 
 <details>
 <summary><b>Feedback, reading and touch</b></summary>
@@ -289,3 +227,7 @@ Your birthday, your name and your home address stay on your device; the address 
 Text follows your browser's text size and controls are sized for fingers. **Back**, Escape and the **×** close one thing at a time. A tab starts at its top without a search or filters.
 
 </details>
+
+---
+
+**Next:** the [Setup guide](Setup-guide.md), if you want a SideQuest of your own. Back to [Home](Home.md).

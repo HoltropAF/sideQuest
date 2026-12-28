@@ -1,8 +1,12 @@
 # Troubleshooting
 
-Tap the problem you see. Before anything drastic, download a backup: **Settings**, **Data**, **Keep a copy**.
+<p align="center"><img src="images/header-troubleshooting.png" width="100%" alt="Troubleshooting: for the day it rains on your parade"></p>
 
-## Using the app
+Something not doing what you expected? Tap the sentence that sounds like your problem.
+
+One thing before you try anything big: download a backup first, under **Settings**, **Data**, **Keep a copy**. And never clear the browser's site data without one, because that removes everything.
+
+## In the app
 
 <details>
 <summary><b>A planned or cancelled visit has gone</b></summary>
@@ -134,4 +138,8 @@ Your database was set up before 0.12.0. Run [scripts/sidequest-visits.sql](../..
 
 </details>
 
+---
+
 Still stuck? [Open an issue](https://github.com/HoltropAF/sideQuest/issues) and say what you did, what happened, and which version is in the line at the top of **Settings**. Leave out anything private.
+
+Back to [Using the app](Using-the-app.md) or [Home](Home.md).

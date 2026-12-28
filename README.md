@@ -60,7 +60,7 @@ A small file that teaches your own AI to turn links, screenshots or a wish into 
 | Claude Code | [skills/sidequest-ideas](skills/sidequest-ideas/SKILL.md) | Copy the folder to `~/.claude/skills/` |
 | ChatGPT and others | [SKILL.md](https://github.com/HoltropAF/sideQuest/releases/latest/download/SKILL.md) | Upload it to a project, or paste its text |
 
-Copy the AI's answer and paste it in SideQuest under **+**, **Add with AI**. You see what is new before anything is added. [More about this](https://github.com/HoltropAF/sideQuest/wiki/Using-the-app#add-ideas-with-ai).
+Copy the AI's answer and paste it in SideQuest under **+**, **Add with AI**. You see what is new before anything is added. [More about this](https://github.com/HoltropAF/sideQuest/wiki/Using-the-app#let-ai-do-the-typing).
 
 ## Make it your own
 

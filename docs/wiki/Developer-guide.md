@@ -1,8 +1,10 @@
 # Developer guide
 
-This page is for people who want to know how SideQuest works under the surface, or who want to change the code. If you only want your own copy running, the [Setup guide](Setup-guide.md) is all you need.
+<p align="center"><img src="images/header-developer.png" width="100%" alt="Developer guide: how it is built, and how to change it"></p>
 
-The first part shows where everything runs and how to work on the code. After that comes the reference: which file does what, what is stored where, and how a release goes.
+SideQuest is a small React app without a server of its own. This page is for people who want to know how it works, or who want to change it. If you only want your own copy running, the [Setup guide](Setup-guide.md) is all you need.
+
+The first half is meant to be read: where everything runs, how to get it going on your computer, and how to make a change. From [Stack](#stack) on it is a reference: which file does what, what is stored where, and how a release goes.
 
 ## How SideQuest is built
 
@@ -188,7 +190,7 @@ The first number is for an official release: a version that is finished enough t
 
 ## Screenshots
 
-All pictures are of 2.0.0, in light mode at phone size, with demo content. The numbered boxes come from `marks` in the script. `node e2e/pictures.cjs` takes them all again, or only the ones you name (`node e2e/pictures.cjs home filter`). It starts the app against the stand-in for Supabase and uses the network only for map squares. Run it when the interface changes, look at the result, and commit it.
+`node scripts/wiki-headers.cjs` draws the page headers. All pictures are of 2.0.0, in light mode at phone size, with demo content. The numbered boxes come from `marks` in the script. `node e2e/pictures.cjs` takes them all again, or only the ones you name (`node e2e/pictures.cjs home filter`). It starts the app against the stand-in for Supabase and uses the network only for map squares. Run it when the interface changes, look at the result, and commit it.
 
 README pictures live in `docs/readme/` and wiki pictures in `docs/wiki/images/`.
 
@@ -232,3 +234,7 @@ Each release is one merge commit on `main`, so `git revert -m 1 <commit>` on `ma
 ## Shared parts
 
 What works the same in several tabs is one piece of code: `SearchField`, `SelectBar`, `SwipeRow`, `useLongPress` and `useTabSwipe` in `src/components`, and `shortDate` and `visitPhotos` in `src/visits.ts`. Forms open and close through `openIdeaForm`, `closeIdeaForm`, `openLogForm` and `closeLogForm` in `useApp.ts`; `useUnsaved` asks before a filled-in form closes. `e2e/same.spec.cjs` checks that they behave alike.
+
+---
+
+Back to [Home](Home.md).
