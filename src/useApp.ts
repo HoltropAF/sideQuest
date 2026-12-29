@@ -451,10 +451,21 @@ export function useApp() {
     else flash("That photo could not be opened. Try a JPEG or PNG.");
     event.target.value = "";
   };
-  const sendCode = async (e: FormEvent<HTMLFormElement>) => {
+  const submitAuth = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
+    const password = new FormData(e.currentTarget).get("password") as string;
+    const byLink = ((e.nativeEvent as SubmitEvent).submitter as HTMLButtonElement | null)?.value === "link";
+    if (!byLink && !password) return setAuthError("Fill in your password, or ask for a link.");
     setAuthBusy(true);
     setAuthError("");
+    if (session || !byLink) {
+      const { error } = session ? await supabase.auth.updateUser({ password }) : await supabase.auth.signInWithPassword({ email, password });
+      setAuthBusy(false);
+      if (error) return setAuthError(/invalid login/i.test(error.message) ? "That email and password don’t belong together. No password yet? Ask for a link." : error.message);
+      setAuthOpen(false);
+      flash(session ? "Your password is saved" : "You are signed in");
+      return;
+    }
     const { error } = await supabase.auth.signInWithOtp({
       email,
       options: {
@@ -552,7 +563,7 @@ export function useApp() {
     }
     return b.date.localeCompare(a.date);
   });
-  return { here, deleteIdeas, deleteVisit, deleteVisits, setFavourites, setPhotoLink, addShared, aiImport, setAiImport, examples, setExamples, importing, importExisting, deleting, tab, query, setQuery, picked, setPicked, categoryOrder, arrangingFilters, setArrangingFilters, custom, saved, visits, storageError, setStorageError, selected, setSelected, adding, logging, toast, logPhotos, activityAddMode, setActivityAddMode, foodAddMode, setFoodAddMode, addStep, setAddStep, editingDraft, editingVisit, loggedView, compactLogs, setCompactLogs, loggedQuery, setLoggedQuery, loggedFilter, setLoggedFilter, loggedPicked, setLoggedPicked, loggedDeckIndex, setLoggedDeckIndex, favoritesOnly, setFavoritesOnly, listTab, setListTab, sortMode, setSortMode, collectionLimits, setCollectionLimits, logPhotoIndexes, setLogPhotoIndexes, weather, weatherPlace, lookAt, session, rows, editingIdea, authOpen, setAuthOpen, email, setEmail, authBusy, authError, drafts, shownRows, remote, sync, loggedVisits, findItem, photoUrl, all, activityItems, foodItems, go, togglePriorityCategory, movePriorityCategory, toggle, deleteDraft, add, log, editIdea, deleteIdea, editLog, addLogPhotos, sendCode, installApp, dismissConflict, uploadAnyway, exportData, importData, saveLoggedView, filteredLoggedVisits, orderedLoggedVisits, openIdeaForm, closeIdeaForm, openLogForm, closeLogForm, setLogPhotos };
+  return { here, deleteIdeas, deleteVisit, deleteVisits, setFavourites, setPhotoLink, addShared, aiImport, setAiImport, examples, setExamples, importing, importExisting, deleting, tab, query, setQuery, picked, setPicked, categoryOrder, arrangingFilters, setArrangingFilters, custom, saved, visits, storageError, setStorageError, selected, setSelected, adding, logging, toast, logPhotos, activityAddMode, setActivityAddMode, foodAddMode, setFoodAddMode, addStep, setAddStep, editingDraft, editingVisit, loggedView, compactLogs, setCompactLogs, loggedQuery, setLoggedQuery, loggedFilter, setLoggedFilter, loggedPicked, setLoggedPicked, loggedDeckIndex, setLoggedDeckIndex, favoritesOnly, setFavoritesOnly, listTab, setListTab, sortMode, setSortMode, collectionLimits, setCollectionLimits, logPhotoIndexes, setLogPhotoIndexes, weather, weatherPlace, lookAt, session, rows, editingIdea, authOpen, setAuthOpen, email, setEmail, authBusy, authError, drafts, shownRows, remote, sync, loggedVisits, findItem, photoUrl, all, activityItems, foodItems, go, togglePriorityCategory, movePriorityCategory, toggle, deleteDraft, add, log, editIdea, deleteIdea, editLog, addLogPhotos, submitAuth, installApp, dismissConflict, uploadAnyway, exportData, importData, saveLoggedView, filteredLoggedVisits, orderedLoggedVisits, openIdeaForm, closeIdeaForm, openLogForm, closeLogForm, setLogPhotos };
 }
 
 export type AppModel = ReturnType<typeof useApp>;

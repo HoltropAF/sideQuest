@@ -35,9 +35,9 @@ Press **Deploy**. After a minute you get an address such as `my-sidequest.vercel
 
 ## 4. Connect sign-in
 
-Sign-in works by emailing you a link, and Supabase needs to know where that link should lead. In Supabase, open **Authentication**, **URL Configuration**. Put your new address, with `https://`, in **Site URL** and add it under **Redirect URLs**.
+The first sign-in works by emailing you a link, and Supabase needs to know where that link should lead. In Supabase, open **Authentication**, **URL Configuration**. Put your new address, with `https://`, in **Site URL** and add it under **Redirect URLs**.
 
-Open your address, choose **Sign in**, and use the email address of your Supabase account: the built-in mail of a free project only delivers to its own team. The first link makes your account.
+Open your address, choose **Sign in**, and use the email address of your Supabase account: the built-in mail of a free project only delivers to its own team. The first link makes your account; after that you can choose a password in the app.
 
 Then close the door behind you: in Supabase, under **Authentication**, **Sign In / Providers**, switch off **Allow new users to sign up**. From then on the copy is only yours.
 

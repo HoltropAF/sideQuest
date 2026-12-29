@@ -1,5 +1,9 @@
 # What is new
 
+## 2.1.0 — 29 December 2026
+
+- Sign in with a password. Choose one under **Settings → Profile → Your account**. An email link still works, for the first time or when you forget it.
+
 ## 2.0.0 — 28 December 2026
 
 - SideQuest 2, the first official release. It brings together everything since 1.0: a calmer screen for an idea, your home on the map, the Solarized colours, and example ideas to start with.

@@ -45,6 +45,12 @@ function handle(db, method, url, body) {
     }
   }
   if (path === '/auth/v1/otp') return json(200, {});
+  const user = { id: UID, email: 'demo@example.test', aud: 'authenticated', role: 'authenticated', app_metadata: {}, user_metadata: {}, created_at: '2026-01-01T00:00:00Z' };
+  if (path === '/auth/v1/user' && method === 'PUT') { db.password = JSON.parse(body).password; return json(200, user); }
+  if (path === '/auth/v1/token' && u.searchParams.get('grant_type') === 'password') {
+    if (!db.password || JSON.parse(body).password !== db.password) return json(400, { code: 400, error_code: 'invalid_credentials', msg: 'Invalid login credentials' });
+    return json(200, { access_token: 'stub-access', refresh_token: 'stub-refresh', token_type: 'bearer', expires_in: 360000, expires_at: Math.floor(Date.now() / 1000) + 360000, user });
+  }
   if (path === '/rest/v1/app_feedback' && method === 'POST') {
     const row = JSON.parse(body);
     db.feedback = db.feedback || [];
