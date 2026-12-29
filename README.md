@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://side-quest-six-ebon.vercel.app/"><img src="https://img.shields.io/badge/open_the-app-df5b32?style=for-the-badge&labelColor=173f2c" alt="Open the app"></a>
   <a href="https://github.com/HoltropAF/sideQuest/wiki"><img src="https://img.shields.io/badge/read_the-wiki-df5b32?style=for-the-badge&labelColor=173f2c" alt="Read the wiki"></a>
-  <a href="public/changelog.md"><img src="https://img.shields.io/badge/version-2.1.0-df5b32?style=for-the-badge&labelColor=173f2c" alt="Version 2.0.0"></a>
+  <a href="public/changelog.md"><img src="https://img.shields.io/badge/version-2.1.0-df5b32?style=for-the-badge&labelColor=173f2c" alt="Version 2.1.0"></a>
 </p>
 
 <p align="center">
@@ -73,9 +73,15 @@ To use SideQuest on all your devices you make your own copy. It is free, takes n
 
 Moving over what you already added? Use **Download backup** on the old address and **Restore a backup** on yours.
 
-## Levels of control
+## Three ways to use it
 
-**Use it** on one device, without an account. **Run your own copy**, with your own database, and sync between your devices. **Change it** in your copy's code: SideQuest is open source under the [MIT licence](LICENSE). The [Setup guide](https://github.com/HoltropAF/sideQuest/wiki/Setup-guide) has the first two, the [Developer guide](https://github.com/HoltropAF/sideQuest/wiki/Developer-guide) the last.
+| | What you get | Where your ideas are |
+| --- | --- | --- |
+| **Try the demo** | Invented visits, to look around in | Nowhere: they are examples |
+| **On this device** | Your own list, right away. No email, no account | Only in that browser, on that one device |
+| **Your own copy** | The same on all your devices, with your own web address | In your own Supabase database, which only you manage |
+
+The [Setup guide](https://github.com/HoltropAF/sideQuest/wiki/Setup-guide) helps you make a copy. Want to change how it works? SideQuest is open source under the [MIT licence](LICENSE), and the [Developer guide](https://github.com/HoltropAF/sideQuest/wiki/Developer-guide) shows the way.
 
 ## Supabase and your data
 
