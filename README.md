@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://side-quest-six-ebon.vercel.app/"><img src="https://img.shields.io/badge/open_the-app-df5b32?style=for-the-badge&labelColor=173f2c" alt="Open the app"></a>
   <a href="https://github.com/HoltropAF/sideQuest/wiki"><img src="https://img.shields.io/badge/read_the-wiki-df5b32?style=for-the-badge&labelColor=173f2c" alt="Read the wiki"></a>
-  <a href="public/changelog.md"><img src="https://img.shields.io/badge/version-2.0.0-df5b32?style=for-the-badge&labelColor=173f2c" alt="Version 2.0.0"></a>
+  <a href="public/changelog.md"><img src="https://img.shields.io/badge/version-2.1.0-df5b32?style=for-the-badge&labelColor=173f2c" alt="Version 2.0.0"></a>
 </p>
 
 <p align="center">

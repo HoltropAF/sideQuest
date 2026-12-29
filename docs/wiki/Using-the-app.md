@@ -188,7 +188,7 @@ For this you need [your own copy](Setup-guide.md), because the shared address ta
   <br><i>Sign in, check what goes, and see that it worked</i>
 </p>
 
-**Sign in** under **Settings**, **Profile** with your email address. You get a link by email instead of a password; open it on the same device.
+**Sign in** under **Settings**, **Profile** with your email address. The first time, tap **Email me a link instead** and open that link on the same device. After that, choose a password under **Your account** and sign in with it from then on.
 
 The first time, SideQuest shows you **exactly what it's about to send**. Download the backup it offers, then tap **Start sync**. If you're not sure yet, **Not now** sends nothing, and **Review first sync** on **Profile** brings you back.
 
