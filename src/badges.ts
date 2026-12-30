@@ -1,11 +1,11 @@
 // Badges and levels, as SetTracker has them. Everything is worked out from what is
 // already stored: visits, ideas, favourites. Nothing is saved but which badges were
-// already celebrated, so deleting a visit can take a badge back. Only real visits
+// already celebrated, so deleting a visit can take a badge back (which counts for Trial and error). Only real visits
 // count; nothing depends on money.
 import { visitPhotos } from "./visits";
 export type BadgeVisit = { itemId: string; date: string; rating?: number; note?: string; companions?: string; photos?: string[]; photo?: string; wouldAgain?: string };
 export type BadgeItem = { id: string; kind: "activity" | "food"; category: string; area: string };
-export type BadgeInput = { visits: BadgeVisit[]; item: (id: string) => BadgeItem | undefined; added: number; favourites: number; priority: number; flags: Record<string, boolean>; treasures?: number };
+export type BadgeInput = { visits: BadgeVisit[]; item: (id: string) => BadgeItem | undefined; added: number; favourites: number; priority: number; flags: Record<string, boolean>; treasures?: number; trials?: number };
 
 type Rarity = "common" | "uncommon" | "rare" | "epic";
 export type Badge = { id: string; group: string; name: string; icon: string; metric: string; tiers: number[]; hint: string; unit: string; rarity: Rarity; secret?: boolean };
@@ -18,7 +18,7 @@ const most = (list: string[]) => { const count = new Map<string, number>(); list
 const season = (month: number) => (month === 12 || month <= 2 ? "winter" : month <= 5 ? "spring" : month <= 8 ? "summer" : "autumn");
 
 // Every number a badge can ask for.
-export function badgeStats({ visits, item, added, favourites, priority, flags, treasures = 0 }: BadgeInput): Record<string, number> {
+export function badgeStats({ visits, item, added, favourites, priority, flags, treasures = 0, trials = 0 }: BadgeInput): Record<string, number> {
   const dated = visits.filter((visit) => /^\d{4}-\d{2}-\d{2}$/.test(visit.date)).sort((a, b) => a.date.localeCompare(b.date));
   const kinds = visits.map((visit) => item(visit.itemId));
   const months = [...new Set(dated.map((visit) => visit.date.slice(0, 7)))].sort();
@@ -58,7 +58,7 @@ export function badgeStats({ visits, item, added, favourites, priority, flags, t
     mirror: dated.some((visit) => { const digits = visit.date.slice(8) + visit.date.slice(5, 7) + visit.date.slice(0, 4); return digits === [...digits].reverse().join(""); }) ? 1 : 0,
     secretVersion: flags.version ? 1 : 0,
     secretTreasure: flags.treasure ? 1 : 0,
-    treasures,
+    treasures, trials,
     secretEgg: flags.egg ? 1 : 0,
   };
 }
@@ -98,6 +98,7 @@ export const badges: Badge[] = [
   flag("tapper", "Secret", "Curious tapper", "👆", "secretVersion", "tapping where nobody taps", "rare", true),
   flag("treasure", "Secret", "Treasure hunter", "🏴‍☠️", "secretTreasure", "finding the X on the map", "epic", true),
   { ...ladder("digger", "Secret", "X marks the spot", "⛏️", "treasures", [5, 15, 30, 60, 100], "finding the X again and again", "times found", "uncommon"), secret: true },
+  { ...ladder("trial", "Secret", "Trial and error", "🧪", "trials", [1, 3, 5, 10, 25], "losing a badge by deleting what earned it", "times", "uncommon"), secret: true },
   flag("egg", "Secret", "Egg finder", "🥚", "secretEgg", "finding the egg at Easter", "rare", true),
 ];
 

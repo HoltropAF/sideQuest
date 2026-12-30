@@ -1,6 +1,7 @@
 // The Badges half of Memories: your level, what is nearest, and every badge by group.
 import { treasureCount } from "../fun/treasure";
-import { useEffect, useMemo, useState, type CSSProperties } from "react";
+import { lostBadges, lostOne, trialCount } from "../fun/trials";
+import { useEffect, useMemo, useRef, useState, type CSSProperties } from "react";
 import { showMoment } from "../fun/moments";
 import { type AppModel } from "../useApp";
 import { badgeGroups, closest, earnedKeys, evaluateAll, levelOf, tierColours, tierNames, type BadgeInput, type Earned } from "../badges";
@@ -17,17 +18,18 @@ const CELEBRATED = "sq-badges-celebrated";
 function useBadges(app: AppModel): Earned[] {
   useExtras();
   const priority = priorityIds().length;
+  const trials = trialCount();
   const { custom, findItem, loggedVisits, saved } = app;
   return useMemo(() => {
     const input: BadgeInput = {
       visits: loggedVisits, item: (id) => findItem(id),
       added: custom.filter((item) => !item.draft).length, favourites: saved.length, priority,
-      treasures: treasureCount(),
+      treasures: treasureCount(), trials,
       flags: { version: read<boolean>("sq-secret", false), treasure: read<boolean>("sq-treasure", false), egg: read<number>("sq-egg", 0) > 0 },
     };
     return evaluateAll(input);
     // The lists are new on every render; their sizes and the visits say when to work it out again.
-  }, [loggedVisits.length, JSON.stringify(loggedVisits.map((visit) => [visit.id, visit.date, visit.rating, visit.note, visit.companions, visit.photos?.length])), custom.length, saved.length, priority]);
+  }, [loggedVisits.length, JSON.stringify(loggedVisits.map((visit) => [visit.id, visit.date, visit.rating, visit.note, visit.companions, visit.photos?.length])), custom.length, saved.length, priority, trials]);
 }
 
 // Watches for a badge or a tier that is new and celebrates it once. The first time on
@@ -35,6 +37,17 @@ function useBadges(app: AppModel): Earned[] {
 export function BadgeWatcher({ app }: { app: AppModel }) {
   const all = useBadges(app);
   const keys = earnedKeys(all).join(",");
+  // Deleting hides something at once, and is final a few seconds later. If a badge is gone by then, that counts.
+  const waiting = Boolean(app.deleting.pending);
+  const steady = useRef<{ keys: string[]; waited: boolean }>({ keys: [], waited: false });
+  const [, again] = useState(0);
+  useEffect(() => {
+    if (waiting) { steady.current.waited = true; return; }
+    const now = keys ? keys.split(",") : [];
+    const lost = steady.current.waited && lostBadges(steady.current.keys, now);
+    steady.current = { keys: now, waited: false };
+    if (lost && !read<boolean>("sq-demo", false)) { lostOne(); again((count) => count + 1); }
+  }, [waiting, keys]);
   const { level, title } = levelOf(all.reduce((sum, earned) => sum + earned.xp, 0));
   // A level is new once: the highest one seen is kept, so losing a visit and logging it again is quiet.
   useEffect(() => {

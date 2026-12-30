@@ -2,16 +2,17 @@
 // The settings themselves belong to this device and are not part of a backup.
 import { read, write } from "../storage";
 import { restoreTreasure, treasureCount } from "./treasure";
+import { restoreTrials, trialCount } from "./trials";
 import { parseBirthday, validBirthYear } from "./seasons";
 
-type FunBackup = { birthday: string; birthYear?: number | null; celebrated: string[]; treasures?: number };
+type FunBackup = { birthday: string; birthYear?: number | null; celebrated: string[]; treasures?: number; trials?: number };
 
-export const exportFun = (): FunBackup => ({ birthday: read<string>("sq-birthday", ""), birthYear: read<number | null>("sq-birth-year", null), celebrated: read<string[]>("sq-celebrated", []), treasures: treasureCount() });
+export const exportFun = (): FunBackup => ({ birthday: read<string>("sq-birthday", ""), birthYear: read<number | null>("sq-birth-year", null), celebrated: read<string[]>("sq-celebrated", []), treasures: treasureCount(), trials: trialCount() });
 
 // Takes only what is valid; a backup without this part leaves what is on the device alone.
 export function restoreFun(value: unknown) {
   if (!value || typeof value !== "object") return;
-  const { birthday, birthYear, celebrated, treasures } = value as Partial<FunBackup>;
+  const { birthday, birthYear, celebrated, treasures, trials } = value as Partial<FunBackup>;
   const entries: Record<string, unknown> = {};
   if (typeof birthday === "string" && (birthday === "" || parseBirthday(birthday))) {
     entries["sq-birthday"] = birthday;
@@ -22,4 +23,5 @@ export function restoreFun(value: unknown) {
   if (Array.isArray(celebrated)) entries["sq-celebrated"] = celebrated.filter((key) => typeof key === "string").slice(0, 500);
   if (Object.keys(entries).length) write(entries);
   restoreTreasure(treasures);
+  restoreTrials(trials);
 }
