@@ -115,7 +115,7 @@ A quiet list isn't everyone's idea of nostalgia. Under **Settings**, **Look**, *
   <br><i>Your level, one badge up close, and the collection</i>
 </p>
 
-Go out often enough and you start collecting badges. There are thirty-one: for places, food, friends, streaks and a few that stay secret until you stumble on them. Most come in steps, from Bronze to Diamond.
+Go out often enough and you start collecting badges. There are thirty-two: for places, food, friends, streaks and a few that stay secret until you stumble on them. Most come in steps, from Bronze to Diamond.
 
 Together they make up your level **(1)**, which begins at Wanderer and ends at Living legend. **Closest to unlocking** **(2)** shows the three you've almost got, which is a fine excuse for one more side quest. Tap any badge to see how to earn it.
 

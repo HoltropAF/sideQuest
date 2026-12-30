@@ -1,5 +1,9 @@
 # What is new
 
+## 2.2.0 — 30 December 2026
+
+- A new secret badge: **Trial and error**. It counts how often a badge disappears because you delete what earned it. A delete you undo doesn’t count.
+
 ## 2.1.0 — 29 December 2026
 
 - Sign in with a password. Choose one under **Settings → Profile → Your account**. An email link still works, for the first time or when you forget it.

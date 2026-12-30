@@ -38,7 +38,7 @@ The screenshots show demo content.
 
 **Remembers.** The **Memories** tab holds your visits as a quiet list by month, or as a feed, timeline, scrapbook, monthly chapters or deck.
 
-**Rewards.** The other side of **Memories** is **Badges**: thirty-one little trophies for visits, food places, areas, notes, photos, friends and streaks, most with tiers from bronze to diamond and a few kept secret. They add up to a level, from Wanderer to Living legend. They are worked out from your visits, so there is nothing to keep up.
+**Rewards.** The other side of **Memories** is **Badges**: thirty-two little trophies for visits, food places, areas, notes, photos, friends and streaks, most with tiers from bronze to diamond and a few kept secret. They add up to a level, from Wanderer to Living legend. They are worked out from your visits, so there is nothing to keep up.
 
 **Plays along.** Small animations, confetti for milestones and seasonal touches, all under **Fun & motion** and all off when you ask for reduced motion. Flag the ideas you want to do soon, give any idea a photo, found on Google Images in two taps or taken from your phone (without one it shows its spot on the map), and pick one of eight colours, with three Auroras and Solarized among them. A ninth has to be found: look for the X on the map once you have ten visits. It comes back now and then. The logo and the Home button follow the colour, and the Home button can be a compass, a star, or the star in three trail colours.
 
